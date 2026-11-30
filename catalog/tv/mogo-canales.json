@@ -1494,6 +1494,24 @@
       "currentProgramDesc": "Los momentos más destacados de la semifinal femenina del Premier Pádel México Major 2026. Desde la Arena GNP Seguros, en Acapulco. Disputado el 28 de noviembre de 2026.",
       "descriptionBase": "Canal ESPN 7"
     },
+        {
+      "id": "mogo-canal-canal-yes",
+      "type": "tv",
+      "name": "YES Network",
+      "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/yes_poster.png",
+      "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/yes_logo.png",
+      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
+      "posterShape": "poster",
+      "genres": [
+        "Deportes"
+      ],
+      "description": "EN VIVO AHORA: Sin información de programa\n\nCanal Venevision",
+      "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
+      "tvgId": "YES.co (m3u4u)",
+      "currentProgram": "Sin información de programa",
+      "currentProgramDesc": "",
+      "descriptionBase": "Canal YES Network"
+    },
     {
       "id": "mogo-canal-canal-dsports",
       "type": "tv",
