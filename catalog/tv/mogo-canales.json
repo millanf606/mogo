@@ -1117,7 +1117,7 @@
       "descriptionBase": "Canal HBO Signature"
     },
     {
-      "id": "mogo-canal-canal-hbo-family-2",
+      "id": "mogo-canal-canal-hbo-family-double",
       "type": "tv",
       "name": "HBO Family",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/hbo-family_poster.png",
@@ -1333,24 +1333,6 @@
       "descriptionBase": "Canal ESPN 2"
     },
     {
-      "id": "mogo-canal-canal-espn-2-oeste",
-      "type": "tv",
-      "name": "ESPN 2 Oeste",
-      "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/espn-2_poster.png",
-      "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/espn-2_logo.png",
-      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
-      "posterShape": "poster",
-      "genres": [
-        "Deportes"
-      ],
-      "description": "13:00 │ EN VIVO AHORA: Fútbol Eredivisie\nFecha 14 de la Eredivisie temporada 2026-27. PEC Zwolle superó a AZ Alkmaar con un 3-1 en su último cara a cara en enero de este año. Desde el MAC³PARK stadion, en Zwolle, Países Bajos.\n\n15:00 │ A CONTINUACIÓN: El show de la Copa Libertadores\nEl camino de Estudiantes de La Plata y Palmeiras rumbo a la final de la CONMEBOL Libertadores 2026.\n\nCanal ESPN 2 Oeste",
-      "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
-      "tvgId": "ESP2NH.mx (m3u4u)",
-      "currentProgram": "Fútbol Eredivisie",
-      "currentProgramDesc": "Fecha 14 de la Eredivisie temporada 2026-27. PEC Zwolle superó a AZ Alkmaar con un 3-1 en su último cara a cara en enero de este año. Desde el MAC³PARK stadion, en Zwolle, Países Bajos.",
-      "descriptionBase": "Canal ESPN 2 Oeste"
-    },
-    {
       "id": "mogo-canal-canal-espn-3",
       "type": "tv",
       "name": "ESPN 3",
@@ -1367,24 +1349,6 @@
       "currentProgram": "Goles de la Premier League",
       "currentProgramDesc": "El repaso a las grandes emociones con los goles del campeonato inglés de fútbol.",
       "descriptionBase": "Canal ESPN 3"
-    },
-    {
-      "id": "mogo-canal-canal-espn-3-oeste",
-      "type": "tv",
-      "name": "ESPN 3 Oeste",
-      "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/espn-3_poster.png",
-      "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/espn-3_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/9Q7tyKiC8KKI710WwRbjbvlVyaK.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Deportes"
-      ],
-      "description": "13:00 │ EN VIVO AHORA: The Pat McAfee Show\nPat McAfee aporta su humor y sarcasmo al micrófono para resaltar las principales noticias del día.\n\n15:00 │ A CONTINUACIÓN: FIM Road Racing World Championship Highlights\nRecopilación de los momentos más emocionantes de las carreras del campeonato mundial de motociclismo.\n\nCanal ESPN 3 Oeste",
-      "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
-      "tvgId": "ESPN3N.mx (m3u4u)",
-      "currentProgram": "The Pat McAfee Show",
-      "currentProgramDesc": "Pat McAfee aporta su humor y sarcasmo al micrófono para resaltar las principales noticias del día.",
-      "descriptionBase": "Canal ESPN 3 Oeste"
     },
     {
       "id": "mogo-canal-canal-espn-4",
@@ -1405,24 +1369,6 @@
       "descriptionBase": "Canal ESPN 4"
     },
     {
-      "id": "mogo-canal-canal-espn-4-oeste",
-      "type": "tv",
-      "name": "ESPN 4 Oeste",
-      "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/espn-4_poster.png",
-      "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/espn-4_logo.png",
-      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
-      "posterShape": "poster",
-      "genres": [
-        "Deportes"
-      ],
-      "description": "13:00 │ EN VIVO AHORA: Fútbol Americano NFL\nBucky Irving corrió 106 yardas y consiguió dos anotaciones en el duelo de la semana 7 para darle la victoria a Tampa Bay Buccaneers. Por su parte, Bobby Okereke lideró la defensiva de los Panthers con 7 derribos.\n\n15:00 │ A CONTINUACIÓN: Big Day With Peter Schrager\nEl programa diario de Peter Schrager contará con panelistas rotativos centrados principalmente en la NFL, además de ofrecer cobertura sobre otras noticias deportivas importantes.\n\nCanal ESPN 4 Oeste",
-      "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
-      "tvgId": "ESP4MXS.mx (m3u4u)",
-      "currentProgram": "Fútbol Americano NFL",
-      "currentProgramDesc": "Bucky Irving corrió 106 yardas y consiguió dos anotaciones en el duelo de la semana 7 para darle la victoria a Tampa Bay Buccaneers. Por su parte, Bobby Okereke lideró la defensiva de los Panthers con 7 derribos.",
-      "descriptionBase": "Canal ESPN 4 Oeste"
-    },
-    {
       "id": "mogo-canal-canal-espn-5",
       "type": "tv",
       "name": "ESPN 5",
@@ -1439,24 +1385,6 @@
       "currentProgram": "Fútbol Serie A",
       "currentProgramDesc": "Desde el Estadio Via del Mare en Lecce, Apulia, Italia.",
       "descriptionBase": "Canal ESPN 5"
-    },
-    {
-      "id": "mogo-canal-canal-espn-5-oeste",
-      "type": "tv",
-      "name": "ESPN 5 Oeste",
-      "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/espn-5_poster.png",
-      "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/espn-5_logo.png",
-      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
-      "posterShape": "poster",
-      "genres": [
-        "Deportes"
-      ],
-      "description": "13:00 │ EN VIVO AHORA: Fútbol Americano NFL\nSan Francisco 49ers registra una marca de 3-0 ante rivales de la NFC Oeste, incluyendo la victoria en la semana 5 frente a Seattle Seahawks. En ese duelo, Jaxon Smith-Njigba lideró la ofensiva de los Seahawks con 102 yardas por recepción.\n\n15:00 │ A CONTINUACIÓN: Automovilismo Fórmula 1\nCobertura de la carrera principal de la ronda 22 de la Fórmula 1, 2026 con el Gran Premio de Catar. Desde el Circuito Internacional de Lusail, Catar.\n\nCanal ESPN 5 Oeste",
-      "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
-      "tvgId": "ESP5CES.mx (m3u4u)",
-      "currentProgram": "Fútbol Americano NFL",
-      "currentProgramDesc": "San Francisco 49ers registra una marca de 3-0 ante rivales de la NFC Oeste, incluyendo la victoria en la semana 5 frente a Seattle Seahawks. En ese duelo, Jaxon Smith-Njigba lideró la ofensiva de los Seahawks con 102 yardas por recepción.",
-      "descriptionBase": "Canal ESPN 5 Oeste"
     },
     {
       "id": "mogo-canal-canal-espn-6",
@@ -1565,24 +1493,6 @@
       "currentProgram": "Espanyol vs. Getafe",
       "currentProgramDesc": "El Reial Club Deportiu Espanyol de Barcelona se enfrenta al Getafe Club de Fútbol.",
       "descriptionBase": "Canal SKY Sports Oeste"
-    },
-    {
-      "id": "mogo-canal-canal-dazn-la-liga",
-      "type": "tv",
-      "name": "DAZN La Liga",
-      "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/dazn_liga_poster.png",
-      "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/daznliga_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/jnNSZnm0F8kmSNVFl68rvHOoYpP.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Deportes"
-      ],
-      "description": "12:15 │ EN VIVO AHORA: El Post\nDisfruta del programa en directo de El Post, en el que analizamos la jornada de LALIGA EA SPORTS 2024/2025.\n\n14:00 │ A CONTINUACIÓN: LaLiga EA Sports\nFrom Riyadh Air Metropolitano in Madrid.\n\nCanal DAZN La Liga",
-      "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
-      "tvgId": "DAZNLLES.es (m3u4u)",
-      "currentProgram": "El Post",
-      "currentProgramDesc": "Disfruta del programa en directo de El Post, en el que analizamos la jornada de LALIGA EA SPORTS 2024/2025.",
-      "descriptionBase": "Canal DAZN La Liga"
     },
     {
       "id": "mogo-canal-canal-cnn-internacional",
