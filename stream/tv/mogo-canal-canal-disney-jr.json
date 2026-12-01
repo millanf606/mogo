@@ -1,8 +1,12 @@
 {
   "streams": [
     {
-      "title": "Disney Jr.",
-      "url": "http://181.78.197.59:8000/play/a09f/index.m3u8?hls"
+      "title": "Disney Jr. HD",
+      "url": "http://179.0.104.255:8010/play/a02j/index.m3u8?hls"
+    },
+        {
+      "title": "Disney Jr. SD",
+      "url": "http://38.226.49.253:8000/play/a034/index.m3u8?hls"
     }
   ]
 }
