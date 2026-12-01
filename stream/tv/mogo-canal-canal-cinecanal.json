@@ -2,11 +2,19 @@
   "streams": [
     {
       "title": "Cinecanal HD",
-      "url": "http://181.78.197.59:8000/play/a07r/index.m3u8?hls"
+      "url": "http://181.224.255.210:8001/play/a0ob/index.m3u8?hls"
+    },
+        {
+      "title": "Cinecanal HD",
+      "url": "http://38.226.49.253:8000/play/a05z/index.m3u8?hls"
     },
         {
       "title": "Cinecanal DD",
       "url": "https://barinaslive1.boldmss.com/CINECANAL/CINECANAL.isml/CINECANAL.m3u8?hls"
+    },
+    {
+      "title": "Cinecanal SD",
+      "url": "http://190.60.45.197:2222/play/a02c/index.m3u8?hls"
     }
   ]
 }
