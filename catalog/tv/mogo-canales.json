@@ -775,24 +775,6 @@
       "descriptionBase": "Canal Tooncast"
     },
     {
-      "id": "mogo-canal-canal-tnt-oeste",
-      "type": "tv",
-      "name": "TNT Oeste",
-      "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/tnt_poster.png",
-      "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/tnt_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/u6QKT8EqpPHoPUng7aE90mWXigX.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Cine"
-      ],
-      "description": "16:59 │ EN VIVO AHORA: Geo-Tormenta\nLa red de satélites diseñada para controlar el clima global empieza a fallar, por lo que un obstinado ingeniero de comunicaciones se ve obligado a trabajar junto a su hermano.\n\n19:05 │ A CONTINUACIÓN: MasterChef Chile\nUn programa que se ha realizado en más de 145 países presenta la versión chilena, donde 15 chefs aficionados y otros seleccionados entre miles competirán por cumplir el sueño de convertirse en el primer MasterChef de Chile.\n\nCanal TNT Oeste",
-      "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
-      "tvgId": "TNTLCHH.co (m3u4u)",
-      "currentProgram": "Geo-Tormenta",
-      "currentProgramDesc": "La red de satélites diseñada para controlar el clima global empieza a fallar, por lo que un obstinado ingeniero de comunicaciones se ve obligado a trabajar junto a su hermano.",
-      "descriptionBase": "Canal TNT Oeste"
-    },
-    {
       "id": "mogo-canal-canal-tnt",
       "type": "tv",
       "name": "TNT",
@@ -805,7 +787,7 @@
       ],
       "description": "17:19 │ EN VIVO AHORA: Madagascar 3: Los fugitivos\nAlex, Marty, Melman y Gloria siguen con la esperanza de regresar al zoológico del Parque Central de Nueva York, pero se ven obligados a desviarse a Europa para encontrar a los pingüinos y chimpancés que asaltaron el banco del casino de Monte Carlo. Cuando la oficial francesa de control animal, la capitana Chantal Dubois, los encuentra, los animales se ven obligados a ocultarse en un circo viajero.\n\n18:55 │ A CONTINUACIÓN: Geo-Tormenta\nLa red de satélites diseñada para controlar el clima global empieza a fallar, por lo que un obstinado ingeniero de comunicaciones se ve obligado a trabajar junto a su hermano.\n\nCanal TNT",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
-      "tvgId": "TNTLH.co (m3u4u)",
+      "tvgId": "TNTLCHH.co (m3u4u)",
       "currentProgram": "Madagascar 3: Los fugitivos",
       "currentProgramDesc": "Alex, Marty, Melman y Gloria siguen con la esperanza de regresar al zoológico del Parque Central de Nueva York, pero se ven obligados a desviarse a Europa para encontrar a los pingüinos y chimpancés que asaltaron el banco del casino de Monte Carlo. Cuando la oficial francesa de control animal, la capitana Chantal Dubois, los encuentra, los animales se ven obligados a ocultarse en un circo viajero.",
       "descriptionBase": "Canal TNT"
