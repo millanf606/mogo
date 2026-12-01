@@ -1,8 +1,12 @@
 {
   "streams": [
     {
-      "title": "Nick Jr.",
+      "title": "Nick Jr. HD",
       "url": "http://190.61.42.218:9000/play/a01u/index.m3u8?hls"
+    },
+        {
+      "title": "Nick Jr. SD",
+      "url": "http://181.224.255.210:8001/play/a0mm/index.m3u8?hls"
     }
   ]
 }
