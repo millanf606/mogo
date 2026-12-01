@@ -2,15 +2,15 @@
   "streams": [
     {
       "title": "ESPN 3 HD",
-      "url": "http://181.78.21.38:8000/play/a05h/index.m3u8?hls"
-    },
-	      {
-      "title": "ESPN 3 HD",
-      "url": "http://170.79.235.133:8002/play/a031/index.m3u8?hls"
+      "url": "http://38.226.49.253:8000/play/a07g/index.m3u8?hls"
     },
 	    {
       "title": "ESPN 3 DD",
       "url": "https://barinaslive1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8?hls"
+    },
+	    {
+      "title": "ESPN 3 SD",
+      "url": "hhttp://190.60.45.197:2222/play/a045/index.m3u8?hls"
     }
   ]
 }
