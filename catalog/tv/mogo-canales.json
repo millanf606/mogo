@@ -1116,6 +1116,24 @@
       "currentProgramDesc": "La nominación de Clarence Thomas a la Corte Suprema es cuestionada cuando Anita Hill testifica que ha sido acosada sexualmente por él.",
       "descriptionBase": "Canal HBO Signature"
     },
+        {
+      "id": "mogo-canal-canal-hbo-family",
+      "type": "tv",
+      "name": "HBO Family",
+      "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/hbo-family_poster.png",
+      "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/hbo-family_logo.png",
+      "background": "https://image.tmdb.org/t/p/w1280/dnZdaGpQ36DlPkyr2bvaxPvc2OA.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Infantil"
+      ],
+      "description": "09:33 │ EN VIVO AHORA: Amigos salvajes 2\nUn grupo de animales se une para rescatar a un perro salchicha secuestrado por mascotas domesticadas.\n\n10:51 │ A CONTINUACIÓN: Un misterio de navidad\nHace cien años, un niño descubrió una tira de cascabeles mágicos de Papá Noel en Shelter Bay, Oregón, y trajo consigo un siglo de prosperidad y paz para la pequeña ciudad. Ahora, a pocos días de Navidad, los cascabeles desaparecen.\n\nCanal HBO Family",
+      "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
+      "tvgId": "HBOFMHD.co (m3u4u)",
+      "currentProgram": "Amigos salvajes 2",
+      "currentProgramDesc": "Un grupo de animales se une para rescatar a un perro salchicha secuestrado por mascotas domesticadas.",
+      "descriptionBase": "Canal HBO Family"
+    },
     {
       "id": "mogo-canal-canal-hbo-mundi",
       "type": "tv",
