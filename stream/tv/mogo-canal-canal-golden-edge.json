@@ -1,8 +1,16 @@
 {
   "streams": [
     {
+      "title": "Golden EDGE HD",
+      "url": "http://181.78.82.130:8000/play/a0nq/index.m3u8?hls"
+    },
+      {
       "title": "Golden EDGE SD",
-      "url": "http://181.78.21.38:8000/play/a07e/index.m3u8?hls"
+      "url": "http://38.226.49.253:8000/play/a045/index.m3u8?hls"
+    },
+      {
+      "title": "Golden EDGE SD",
+      "url": "http://181.224.255.210:8001/play/a0qu/index.m3u8?hls"
     }
   ]
 }
