@@ -1,8 +1,12 @@
 {
   "streams": [
     {
-      "title": "A&E",
-      "url": "http://170.244.209.30:8000/play/a0gt/index.m3u8?hls"
+      "title": "A&E SD",
+      "url": "http://38.226.49.253:8000/play/a05m/index.m3u8?hls"
+    },
+        {
+      "title": "A&E HD",
+      "url": "http://181.224.255.210:8001/play/a0edfhg/index.m3u8?hls"
     }
   ]
 }
