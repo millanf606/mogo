@@ -1,8 +1,12 @@
 {
   "streams": [
     {
-      "title": "HBO Oeste",
+      "title": "HBO Oeste HD",
       "url": "http://45.167.1.138:8000/play/a00h"
+    },
+        {
+      "title": "HBO Oeste HD",
+      "url": "http://186.33.1.71:8000/play/a0l2/index.m3u8"
     }
   ]
 }
