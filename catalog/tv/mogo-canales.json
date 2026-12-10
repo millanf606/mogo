@@ -1440,6 +1440,24 @@
       "currentProgramDesc": "An all-access behind-the-scenes look at the 2025 Brooklyn Nets basketball season.",
       "descriptionBase": "Canal YES Network"
     },
+        {
+      "id": "mogo-canal-canal-f1",
+      "type": "tv",
+      "name": "DAZN F1",
+      "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/f1_poster.png",
+      "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/f1_logo.png",
+      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
+      "posterShape": "poster",
+      "genres": [
+        "Deportes"
+      ],
+      "description": "EN VIVO AHORA: Sin información de programa\n\nCanal Venevision",
+      "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
+      "tvgId": "DAZN F1 HD.es (src02)",
+      "currentProgram": "Sin información de programa",
+      "currentProgramDesc": "",
+      "descriptionBase": "Canal DAZN F1"
+    },
     {
       "id": "mogo-canal-canal-dsports",
       "type": "tv",
