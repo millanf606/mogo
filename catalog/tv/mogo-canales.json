@@ -1404,6 +1404,24 @@
       "currentProgramDesc": "Semana 13 de la temporada regular 2026 de la NFL. Desde el Lumen Field, en Seattle. Dallas Cowboys lidera la serie histórica 12-10. Por su parte, Seattle Seahawks registra una marca de 4-2 como local.",
       "descriptionBase": "Canal ESPN 7"
     },
+        {
+      "id": "mogo-canal-canal-fs1",
+      "type": "tv",
+      "name": "Fox Sports 1",
+      "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/fs1_poster.png",
+      "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/fs1_logo.png",
+      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
+      "posterShape": "poster",
+      "genres": [
+        "Deportes"
+      ],
+      "description": "EN VIVO AHORA: Sin información de programa\n\nCanal Venevision",
+      "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
+      "tvgId": "FS1HD.us (m3u4u)",
+      "currentProgram": "Sin información de programa",
+      "currentProgramDesc": "",
+      "descriptionBase": "Canal Fox Sports 1"
+    },
     {
       "id": "mogo-canal-canal-yes",
       "type": "tv",
