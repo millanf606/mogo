@@ -2,6 +2,10 @@
   "streams": [
     {
       "title": "HBO Xtreme HD",
+      "url": "http://200.59.191.177:8000/play/a0pr/index.m3u8?hls"
+    },
+    {
+      "title": "HBO Xtreme HD",
       "url": "http://179.0.104.255:8010/play/a01o/index.m3u8?hls"
     },
         {
@@ -11,6 +15,10 @@
         {
       "title": "HBO Xtreme SD",
       "url": "http://190.97.251.144:8000/play/a0d1/index.m3u8?hls"
+    },
+        {
+      "title": "HBO Xtreme HD",
+      "url": "http://45.186.254.75:8000/play/a05d/index.m3u8?hls"
     }
   ]
 }
