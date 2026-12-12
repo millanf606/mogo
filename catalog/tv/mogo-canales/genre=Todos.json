@@ -24,16 +24,16 @@
       "name": "Televen",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/televen_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/televen_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/96ceUBOBx8QTcUJDRUx27ruhdtd.jpg",
+      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
       "posterShape": "poster",
       "genres": [
         "Nacional"
       ],
-      "description": "20:15 │ EN VIVO AHORA: La bomba\nMagazine\n\n21:00 │ A CONTINUACIÓN: Nacer contigo\nTelenovela\n\nCanal Televen",
+      "description": "21:00 │ EN VIVO AHORA: Nacer contigo\nTelenovela\n\n22:00 │ A CONTINUACIÓN: Los Pitufos\nInfantil\n\nCanal Televen",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TELEVEN.ve (src09)",
-      "currentProgram": "La bomba",
-      "currentProgramDesc": "Magazine",
+      "currentProgram": "Nacer contigo",
+      "currentProgramDesc": "Telenovela",
       "descriptionBase": "Canal Televen"
     },
     {
@@ -96,16 +96,16 @@
       "name": "Warner Channel",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/warner_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/warner_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8f9dnOtpArDrOMEylpSN9Sc6fuz.jpg",
       "posterShape": "poster",
       "genres": [
         "Entretenimiento"
       ],
-      "description": "18:18 │ EN VIVO AHORA: Harry Potter and the Prisoner of Azkaban\nEl tercer año de estudios de Harry en Hogwarts se ve amenazado por la fuga de Sirius Black de la prisión de Azkaban. Al parecer, se trata de un peligroso mago que fue cómplice de Lord Voldemort y que intenta vengarse de Harry Potter.\n\n18:24 │ A CONTINUACIÓN: Fast & Furious Presents: Hobbs & Shaw\nEl agente Luke Hobbs y el mercenario Deckard Shaw enfrentan a un terrorista de fuerza sobrenatural, con una mente brillante y un patógeno capaz de aniquilar a la mitad de la población mundial.\n\nCanal Warner Channel",
+      "description": "21:00 │ EN VIVO AHORA: Harry Potter y el cáliz de fuego\nHogwarts se prepara para el Torneo de los Tres Magos, en el que competirán tres escuelas de hechicería. Para sorpresa de todos, Harry Potter es elegido para participar en la competencia, en la que deberá luchar contra dragones, internarse en el agua y enfrentarse a sus mayores miedos.\n\n23:41 │ A CONTINUACIÓN: The Big Bang Theory\nPenny y Leonard tienen una pelea que amenaza su relación. Sheldon y Wil Wheaton se enfrentan una vez más.\n\nCanal Warner Channel",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "WOLEARH.ar (m3u4u)",
-      "currentProgram": "Harry Potter and the Prisoner of Azkaban",
-      "currentProgramDesc": "El tercer año de estudios de Harry en Hogwarts se ve amenazado por la fuga de Sirius Black de la prisión de Azkaban. Al parecer, se trata de un peligroso mago que fue cómplice de Lord Voldemort y que intenta vengarse de Harry Potter.",
+      "currentProgram": "Harry Potter y el cáliz de fuego",
+      "currentProgramDesc": "Hogwarts se prepara para el Torneo de los Tres Magos, en el que competirán tres escuelas de hechicería. Para sorpresa de todos, Harry Potter es elegido para participar en la competencia, en la que deberá luchar contra dragones, internarse en el agua y enfrentarse a sus mayores miedos.",
       "descriptionBase": "Canal Warner Channel"
     },
     {
@@ -132,16 +132,16 @@
       "name": "Sony Channel",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/sony_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/sony_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/aPlgkT2FlD7EcE6Vi10I4RTzRqb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ziexSS07RmowuyqAdJMh1sGxjHg.jpg",
       "posterShape": "poster",
       "genres": [
         "Entretenimiento"
       ],
-      "description": "19:10 │ EN VIVO AHORA: Rambo II: La misión\nEl veterano John Rambo es liberado de la cárcel para que ayude en la búsqueda de prisioneros de guerra estadounidenses en el sureste de Asia.\n\n21:00 │ A CONTINUACIÓN: El castigador\nUn agente del FBI se convierte en vigilante luego de que un corrupto ejecutivo ordenara el asesinato de su familia.\n\nCanal Sony Channel",
+      "description": "21:00 │ EN VIVO AHORA: El castigador\nUn agente del FBI se convierte en vigilante luego de que un corrupto ejecutivo ordenara el asesinato de su familia.\n\n23:10 │ A CONTINUACIÓN: Rambo\nEl veterano de Vietnam, John Rambo, envuelve a la policía en una cacería en el bosque tras escapar de un vil comisario.\n\nCanal Sony Channel",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "SETPLEH.co (m3u4u)",
-      "currentProgram": "Rambo II: La misión",
-      "currentProgramDesc": "El veterano John Rambo es liberado de la cárcel para que ayude en la búsqueda de prisioneros de guerra estadounidenses en el sureste de Asia.",
+      "currentProgram": "El castigador",
+      "currentProgramDesc": "Un agente del FBI se convierte en vigilante luego de que un corrupto ejecutivo ordenara el asesinato de su familia.",
       "descriptionBase": "Canal Sony Channel"
     },
     {
@@ -168,16 +168,16 @@
       "name": "AMC",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/amc_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/amc_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/vl2lLJcbbnTcvWH6ZfHlXuLxIaP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eENEf62tMXbhyVvdcXlnQz2wcuT.jpg",
       "posterShape": "poster",
       "genres": [
         "Entretenimiento"
       ],
-      "description": "18:25 │ EN VIVO AHORA: Hulk\nEl científico Bruce Banner se transforma en un monstruo despreciable y poderoso.\n\n21:00 │ A CONTINUACIÓN: Venom 2: Carnage liberado\nDespués de encontrar un cuerpo anfitrión en el periodista de investigación Eddie Brock, el simbionte alienígena debe enfrentarse a un nuevo enemigo, Carnage, el alter ego del asesino en serie Cletus Kasady.\n\nCanal AMC",
+      "description": "21:00 │ EN VIVO AHORA: Venom 2: Carnage liberado\nDespués de encontrar un cuerpo anfitrión en el periodista de investigación Eddie Brock, el simbionte alienígena debe enfrentarse a un nuevo enemigo, Carnage, el alter ego del asesino en serie Cletus Kasady.\n\n22:45 │ A CONTINUACIÓN: El justiciero\nRobert McCall, un antiguo comando de operaciones especiales que ha fingido su propia muerte, se ve obligado a salir de su retiro para salvar la vida de Teri, una joven que se encuentra en manos de unos mafiosos rusos ultraviolentos\n\nCanal AMC",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "AMCANSD.mx (m3u4u)",
-      "currentProgram": "Hulk",
-      "currentProgramDesc": "El científico Bruce Banner se transforma en un monstruo despreciable y poderoso.",
+      "currentProgram": "Venom 2: Carnage liberado",
+      "currentProgramDesc": "Después de encontrar un cuerpo anfitrión en el periodista de investigación Eddie Brock, el simbionte alienígena debe enfrentarse a un nuevo enemigo, Carnage, el alter ego del asesino en serie Cletus Kasady.",
       "descriptionBase": "Canal AMC"
     },
     {
@@ -191,7 +191,7 @@
       "genres": [
         "Entretenimiento"
       ],
-      "description": "20:03 │ EN VIVO AHORA: CSI\nEl equipo investiga a un asesino que mató a una mujer en su casa, pero surgen evidencias que señalan como sospechoso a Nick Stokes.\n\n20:58 │ A CONTINUACIÓN: CSI\nUna mujer anciana es hallada muerta rodeada de sus gatos. Nick y Sara investigan la explosión de un automóvil.\n\nCanal TNT Series",
+      "description": "20:22 │ EN VIVO AHORA: CSI\nEl equipo investiga a un asesino que mató a una mujer en su casa, pero surgen evidencias que señalan como sospechoso a Nick Stokes.\n\n20:58 │ A CONTINUACIÓN: CSI\nUna mujer anciana es hallada muerta rodeada de sus gatos. Nick y Sara investigan la explosión de un automóvil.\n\nCanal TNT Series",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TNTSERH.ar (m3u4u)",
       "currentProgram": "CSI",
@@ -222,16 +222,16 @@
       "name": "Comedy Central",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/comedy-central_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/comedy-central_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/eyi5tMbK6fRtXNFffUTIhRiX0LT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5PD0MeGsoKFGZBn6BSc3VaMlEAN.jpg",
       "posterShape": "poster",
       "genres": [
         "Entretenimiento"
       ],
-      "description": "20:35 │ EN VIVO AHORA: Spin City\nCarter y Stuart comparten la cena de Nochebuena con vecinos ancianos; Mike tiene una confrontación con un mono.\n\n21:00 │ A CONTINUACIÓN: Becker\nReggie planea ayudar a Jake a alcanzar una meta de toda la vida, le guste o no; el éxito se le sube a la cabeza a Linda cuando ella le salva la vida a un paciente.\n\nCanal Comedy Central",
+      "description": "21:00 │ EN VIVO AHORA: Becker\nReggie planea ayudar a Jake a alcanzar una meta de toda la vida, le guste o no; el éxito se le sube a la cabeza a Linda cuando ella le salva la vida a un paciente.\n\n21:20 │ A CONTINUACIÓN: Becker\nEl doctor Becker pasa la Nochebuena en la morgue para identificar el cuerpo de un hombre que murió en su oficina; Reggie se prepara para su fiesta de Navidad.\n\nCanal Comedy Central",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "COMCCEH.co (m3u4u)",
-      "currentProgram": "Spin City",
-      "currentProgramDesc": "Carter y Stuart comparten la cena de Nochebuena con vecinos ancianos; Mike tiene una confrontación con un mono.",
+      "currentProgram": "Becker",
+      "currentProgramDesc": "Reggie planea ayudar a Jake a alcanzar una meta de toda la vida, le guste o no; el éxito se le sube a la cabeza a Linda cuando ella le salva la vida a un paciente.",
       "descriptionBase": "Canal Comedy Central"
     },
     {
@@ -240,16 +240,16 @@
       "name": "FX",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/fx_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/fx_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/5BxrMNGl3YDiWgHCVJu8iLQoJDM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t0RbyVHtPMkDGkQ7EAQpAf9syMp.jpg",
       "posterShape": "poster",
       "genres": [
         "Entretenimiento"
       ],
-      "description": "19:04 │ EN VIVO AHORA: Mentes poderosas\nRuby es una adolescente que ha sido encerrada en un campo de concentración por haber desarrollado superpoderes. Ruby escapa y se une a otros jóvenes fugados con poderes excepcionales, pero los agentes del Gobierno tratarán de capturarlos.\n\n20:59 │ A CONTINUACIÓN: Brigada A: Los magníficos\nCondenados en un tribunal militar por un crimen que no cometieron, un audaz equipo de ex-soldados de las Fuerzas Especiales se une para escapar de prisión y enfrentar su misión más difícil.\n\nCanal FX",
+      "description": "20:59 │ EN VIVO AHORA: Brigada A: Los magníficos\nCondenados en un tribunal militar por un crimen que no cometieron, un audaz equipo de ex-soldados de las Fuerzas Especiales se une para escapar de prisión y enfrentar su misión más difícil.\n\n23:28 │ A CONTINUACIÓN: El archivo\n2049. George Almore es un ingeniero robótico que está a punto de lograr lo que tantos años lleva persiguiendo. El prototipo de androide que está terminando es prácticamente humano, pero todo su trabajo esconde un oscuro propósito.\n\nCanal FX",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "FXLCHD.co (m3u4u)",
-      "currentProgram": "Mentes poderosas",
-      "currentProgramDesc": "Ruby es una adolescente que ha sido encerrada en un campo de concentración por haber desarrollado superpoderes. Ruby escapa y se une a otros jóvenes fugados con poderes excepcionales, pero los agentes del Gobierno tratarán de capturarlos.",
+      "currentProgram": "Brigada A: Los magníficos",
+      "currentProgramDesc": "Condenados en un tribunal militar por un crimen que no cometieron, un audaz equipo de ex-soldados de las Fuerzas Especiales se une para escapar de prisión y enfrentar su misión más difícil.",
       "descriptionBase": "Canal FX"
     },
     {
@@ -281,7 +281,7 @@
       "genres": [
         "Entretenimiento"
       ],
-      "description": "20:30 │ EN VIVO AHORA: Código Talavera\nConsejos prácticos para mejorar espacios y adaptar diseños de interiores a estilos de vida.\n\n21:30 │ A CONTINUACIÓN: Highclere: Un castillo fuera de serie\nAl sur de Inglaterra, y sobre un terreno de más de 2 mil hectáreas, se eleva el castillo Highclere, la imponente casa de campo de estilo isabelino, propiedad de los condes de Carnarvon desde el año 1600.\n\nCanal Hola TV",
+      "description": "21:00 │ EN VIVO AHORA: Código Talavera\nConsejos prácticos para mejorar espacios y adaptar diseños de interiores a estilos de vida.\n\n21:30 │ A CONTINUACIÓN: Highclere: Un castillo fuera de serie\nAl sur de Inglaterra, y sobre un terreno de más de 2 mil hectáreas, se eleva el castillo Highclere, la imponente casa de campo de estilo isabelino, propiedad de los condes de Carnarvon desde el año 1600.\n\nCanal Hola TV",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "HolaTV.ar (src09)",
       "currentProgram": "Código Talavera",
@@ -330,16 +330,16 @@
       "name": "Pasiones",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/pasiones_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/pasiones_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/1LmJem0n7GgvefCZXQEPil3jquS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gCLhbOZJaYv5HjKMU4aMntLMUQs.jpg",
       "posterShape": "poster",
       "genres": [
         "Entretenimiento"
       ],
-      "description": "20:00 │ EN VIVO AHORA: Corona de lágrimas\nRefugio es una mujer sacrificada y madre abnegada que lo da todo por sus tres hijos, Patricio, Ignacio y Edmundo. Mientras que su madre tiene un trabajo modesto, Edmundo estudia medicina, Patricio estudia derecho e Ignacio terminó solamente la secundaria y se dedicó a trabajar en vez de estudiar, lo que lo convirtió en el apoyo monetario de su madre. Ella tiene que sobrepasar muchas vicisitudes y problemas que la hacen depresiva, pero lo peor comienza cuando el hombre que fue el causante de su desgracia y la de sus hijos se atraviesa en el camino.\n\n21:00 │ A CONTINUACIÓN: Tres hermanas\nUna historia de lazos fraternales. Un grupo de jóvenes pasan a la adultez mediante un camino lleno de problemas y situaciones que las hacen crecer.\n\nCanal Pasiones",
+      "description": "21:00 │ EN VIVO AHORA: Tres hermanas\nUna historia de lazos fraternales. Un grupo de jóvenes pasan a la adultez mediante un camino lleno de problemas y situaciones que las hacen crecer.\n\n22:00 │ A CONTINUACIÓN: La chica del momento\nBeatriz se convierte en publicista de una fábrica de jabones del país, revolucionando la publicidad en los años cincuenta. Criada por su abuela paterna, decide embarcarse rumbo a Río de Janeiro cuando encuentra una foto de su madre en una revista.\n\nCanal Pasiones",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "PASNLA.co (m3u4u)",
-      "currentProgram": "Corona de lágrimas",
-      "currentProgramDesc": "Refugio es una mujer sacrificada y madre abnegada que lo da todo por sus tres hijos, Patricio, Ignacio y Edmundo. Mientras que su madre tiene un trabajo modesto, Edmundo estudia medicina, Patricio estudia derecho e Ignacio terminó solamente la secundaria y se dedicó a trabajar en vez de estudiar, lo que lo convirtió en el apoyo monetario de su madre. Ella tiene que sobrepasar muchas vicisitudes y problemas que la hacen depresiva, pero lo peor comienza cuando el hombre que fue el causante de su desgracia y la de sus hijos se atraviesa en el camino.",
+      "currentProgram": "Tres hermanas",
+      "currentProgramDesc": "Una historia de lazos fraternales. Un grupo de jóvenes pasan a la adultez mediante un camino lleno de problemas y situaciones que las hacen crecer.",
       "descriptionBase": "Canal Pasiones"
     },
     {
@@ -384,16 +384,16 @@
       "name": "Tlnovelas",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/tlnovelas_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/tlnovelas_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/jcOAOJKQphUoMZEsBtsME8Tl3KN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mm8TG5P4wKpIRjQksfu9q5n8CEG.jpg",
       "posterShape": "poster",
       "genres": [
         "Entretenimiento"
       ],
-      "description": "19:20 │ EN VIVO AHORA: Amar a muerte\nLa historia de León Carvajal, el gran magnate de telecomunicaciones de México, quien murió asesinado el día de su boda al mismo tiempo que \"El Chino\" Valdés, un sicario a sueldo en Estados Unidos, es ejecutado en la silla eléctrica.\n\n21:00 │ A CONTINUACIÓN: Cuna de lobos\nLa matriarca de una familia lucha contra todo y utiliza sus más bajos instintos con tal de conseguir el poder y la fortuna que tanto desea.\n\nCanal Tlnovelas",
+      "description": "21:00 │ EN VIVO AHORA: Cuna de lobos\nLa matriarca de una familia lucha contra todo y utiliza sus más bajos instintos con tal de conseguir el poder y la fortuna que tanto desea.\n\n21:50 │ A CONTINUACIÓN: María Isabel\nFélix promete no buscar a Graciela. En medio de complicaciones, Graciela da a luz a Rosa Isela. Nicolás trata de extorsionar a Félix y amanece muerto. Elisa, con la compañía de Lucrecia, va al banco a sacar sus joyas y recibe un impacto de bala.\n\nCanal Tlnovelas",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TLNOHI.co (m3u4u)",
-      "currentProgram": "Amar a muerte",
-      "currentProgramDesc": "La historia de León Carvajal, el gran magnate de telecomunicaciones de México, quien murió asesinado el día de su boda al mismo tiempo que \"El Chino\" Valdés, un sicario a sueldo en Estados Unidos, es ejecutado en la silla eléctrica.",
+      "currentProgram": "Cuna de lobos",
+      "currentProgramDesc": "La matriarca de una familia lucha contra todo y utiliza sus más bajos instintos con tal de conseguir el poder y la fortuna que tanto desea.",
       "descriptionBase": "Canal Tlnovelas"
     },
     {
@@ -425,11 +425,11 @@
       "genres": [
         "Entretenimiento"
       ],
-      "description": "20:00 │ EN VIVO AHORA: El Conde: Amor y honor\nGerardo Villarreal controla el proceso legal contra Alejandro, y aunque él asegura que es inocente, el resultado no podía ser peor. Mariana se deja llevar por las emociones y rompe un corazón.\n\n20:55 │ A CONTINUACIÓN: El Conde: Amor y honor\nCuando Gerardo se entera de que localizaron a Alejandro, toma medidas radicales, por eso el mensaje que envió Mariana se queda sin destinatario. Nada detiene a Josefina, sabe cómo ganar aliados.\n\nCanal Telemundo Internacional",
+      "description": "20:55 │ EN VIVO AHORA: El Conde: Amor y honor\nCuando Gerardo se entera de que localizaron a Alejandro, toma medidas radicales, por eso el mensaje que envió Mariana se queda sin destinatario. Nada detiene a Josefina, sabe cómo ganar aliados.\n\n21:50 │ A CONTINUACIÓN: Caso cerrado\nPide la custodia de sus hijos porque el padre les exige hacer las tareas del hogar, lo que provoca constantes accidentes. Su esposa le induce erecciones usando electricidad en los genitales.\n\nCanal Telemundo Internacional",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TELILF.co (m3u4u)",
       "currentProgram": "El Conde: Amor y honor",
-      "currentProgramDesc": "Gerardo Villarreal controla el proceso legal contra Alejandro, y aunque él asegura que es inocente, el resultado no podía ser peor. Mariana se deja llevar por las emociones y rompe un corazón.",
+      "currentProgramDesc": "Cuando Gerardo se entera de que localizaron a Alejandro, toma medidas radicales, por eso el mensaje que envió Mariana se queda sin destinatario. Nada detiene a Josefina, sabe cómo ganar aliados.",
       "descriptionBase": "Canal Telemundo Internacional"
     },
     {
@@ -438,16 +438,16 @@
       "name": "Telemundo",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/telemundo_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/telemundo_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/69Jblm3seQgiPuPQMrJqg9Nxhaz.jpg",
+      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
       "posterShape": "poster",
       "genres": [
         "Entretenimiento"
       ],
-      "description": "20:00 │ EN VIVO AHORA: Al rojo vivo\nLa revista noticiosa que define la agenda de la televisión en español en EE. UU. Se caracteriza por ofrecer, antes que nadie, historias que cautivan al público hispano y por presentarlas en un formato innovador que resalta el aspecto humano.\n\n21:00 │ A CONTINUACIÓN: En casa con Telemundo\nUna oferta ligera, de formato accesible y familiar que incluye entrevistas con estrellas y buenas noticias.\n\nCanal Telemundo",
+      "description": "21:00 │ EN VIVO AHORA: En casa con Telemundo\nUna oferta ligera, de formato accesible y familiar que incluye entrevistas con estrellas y buenas noticias.\n\n22:00 │ A CONTINUACIÓN: Noticias Telemundo mediodía\nUn informativo con un estilo único de narrar noticias de una manera atractiva. Se presentan historias locales y nacionales, desde diferentes ángulos de los acontecimientos, y entrevistas.\n\nCanal Telemundo",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TELESAP.us (m3u4u)",
-      "currentProgram": "Al rojo vivo",
-      "currentProgramDesc": "La revista noticiosa que define la agenda de la televisión en español en EE. UU. Se caracteriza por ofrecer, antes que nadie, historias que cautivan al público hispano y por presentarlas en un formato innovador que resalta el aspecto humano.",
+      "currentProgram": "En casa con Telemundo",
+      "currentProgramDesc": "Una oferta ligera, de formato accesible y familiar que incluye entrevistas con estrellas y buenas noticias.",
       "descriptionBase": "Canal Telemundo"
     },
     {
@@ -461,11 +461,11 @@
       "genres": [
         "Entretenimiento"
       ],
-      "description": "20:30 │ EN VIVO AHORA: La ruta del chile\nSe sigue descubriendo más del chile. En Huejotzingo, Puebla, Enrique prueba el helado de chile loco. Además, en Acolman, Estado de México, Macrina Tozi Martínez cocina mixiote de conejo a los tres chiles.\n\n21:00 │ A CONTINUACIÓN: Los Petersen en el norte argentino\nEn las Salinas Grandes de Jujuy, los chefs se ponen tras los fogones para cocinar un espectacular ojo de bife con pimientos asados.\n\nCanal El Gourmet",
+      "description": "21:00 │ EN VIVO AHORA: Los Petersen en el norte argentino\nEn las Salinas Grandes de Jujuy, los chefs se ponen tras los fogones para cocinar un espectacular ojo de bife con pimientos asados.\n\n21:30 │ A CONTINUACIÓN: Al fuego con Sonia\nEn este episodio, Sonia prepara un bocadillo de espárragos asados con menta y parmesano, seguido de unos pinchos de setas asadas con queso de cabra y cebollino. De postre, unos irresistibles higos asados con mascarpone y miel.\n\nCanal El Gourmet",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "GOURMETN.ar (m3u4u)",
-      "currentProgram": "La ruta del chile",
-      "currentProgramDesc": "Se sigue descubriendo más del chile. En Huejotzingo, Puebla, Enrique prueba el helado de chile loco. Además, en Acolman, Estado de México, Macrina Tozi Martínez cocina mixiote de conejo a los tres chiles.",
+      "currentProgram": "Los Petersen en el norte argentino",
+      "currentProgramDesc": "En las Salinas Grandes de Jujuy, los chefs se ponen tras los fogones para cocinar un espectacular ojo de bife con pimientos asados.",
       "descriptionBase": "Canal El Gourmet"
     },
     {
@@ -474,16 +474,16 @@
       "name": "Food Network",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/food_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/food_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/xnqtBf2oxiHN73R5lXjUVWsWJz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vYyXx39GnjdVoqTHatHoimqG0wX.jpg",
       "posterShape": "poster",
       "genres": [
         "Entretenimiento"
       ],
-      "description": "20:09 │ EN VIVO AHORA: Buddy vs. Duff\nBuddy Valastro y Duff Goldman crean pasteles deslumbrantes, inspirados en Bollywood, para Aarti Sequeira.\n\n20:54 │ A CONTINUACIÓN: Las recetas de Valerie\nPara premiar a su equipo detrás de cámaras, Valerie prepara costillas de cordero marinadas, \"zoodles\" de panzanella, un mix de snacks de miel y romero, y pastel de chocolate marmoleado.\n\nCanal Food Network",
+      "description": "20:54 │ EN VIVO AHORA: Las recetas de Valerie\nPara premiar a su equipo detrás de cámaras, Valerie prepara costillas de cordero marinadas, \"zoodles\" de panzanella, un mix de snacks de miel y romero, y pastel de chocolate marmoleado.\n\n21:17 │ A CONTINUACIÓN: Paraíso ahumado\nEl restaurante Fat Matt's Rib Shack, en Atlanta; Dinosaur BBQ en Harlem, Nueva York; las sabrosas costillas que se sirven en Gates BBQ, en Kansas City; una visita a Pappy's Restaurant, en San Luis; una auténtica barbacoa texana.\n\nCanal Food Network",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "FOODLAH.ar (m3u4u)",
-      "currentProgram": "Buddy vs. Duff",
-      "currentProgramDesc": "Buddy Valastro y Duff Goldman crean pasteles deslumbrantes, inspirados en Bollywood, para Aarti Sequeira.",
+      "currentProgram": "Las recetas de Valerie",
+      "currentProgramDesc": "Para premiar a su equipo detrás de cámaras, Valerie prepara costillas de cordero marinadas, \"zoodles\" de panzanella, un mix de snacks de miel y romero, y pastel de chocolate marmoleado.",
       "descriptionBase": "Canal Food Network"
     },
     {
@@ -492,16 +492,16 @@
       "name": "HGTV",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/hgtv_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/hgtv_logo.png",
-      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
+      "background": "https://image.tmdb.org/t/p/w1280/u1KlXXJNxeghhY6UjSwiiqzaZQH.jpg",
       "posterShape": "poster",
       "genres": [
         "Entretenimiento"
       ],
-      "description": "20:09 │ EN VIVO AHORA: ¿Por qué compré esta casa?\nUna joven pareja tiene suelos de amianto y una peligrosa instalación eléctrica en su jardín, por lo que Kim debe reconstruirlo para que la familia pueda tener un lugar seguro donde prosperar.\n\n20:53 │ A CONTINUACIÓN: La casa más fea\nRetta concluye su aventura. Tres casas del suroeste compiten por una remodelación de 150,000 dólares a cargo de la diseñadora Alison Victoria. La contienda es entre un castillo confuso, una casa angular con gallinas y una remodelación desastrosa.\n\nCanal HGTV",
+      "description": "20:53 │ EN VIVO AHORA: La casa más fea\nRetta concluye su aventura. Tres casas del suroeste compiten por una remodelación de 150,000 dólares a cargo de la diseñadora Alison Victoria. La contienda es entre un castillo confuso, una casa angular con gallinas y una remodelación desastrosa.\n\n21:16 │ A CONTINUACIÓN: La mejor inversión\nRenovaciones del espacio poco convencionales en Los Ángeles; un spa en un resort de estilo marroquí; una casa sostenible construida entre árboles.\n\nCanal HGTV",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "HGTVLAS.ar (m3u4u)",
-      "currentProgram": "¿Por qué compré esta casa?",
-      "currentProgramDesc": "Una joven pareja tiene suelos de amianto y una peligrosa instalación eléctrica en su jardín, por lo que Kim debe reconstruirlo para que la familia pueda tener un lugar seguro donde prosperar.",
+      "currentProgram": "La casa más fea",
+      "currentProgramDesc": "Retta concluye su aventura. Tres casas del suroeste compiten por una remodelación de 150,000 dólares a cargo de la diseñadora Alison Victoria. La contienda es entre un castillo confuso, una casa angular con gallinas y una remodelación desastrosa.",
       "descriptionBase": "Canal HGTV"
     },
     {
@@ -515,11 +515,11 @@
       "genres": [
         "Entretenimiento"
       ],
-      "description": "20:00 │ EN VIVO AHORA: The Rookie\nEl equipo se moviliza para localizar a un sospechoso después de que una serie de sucesos mortales afecten a uno de los suyos. Celina asume su primer caso con la ayuda de Bailey.\n\n20:50 │ A CONTINUACIÓN: The Rookie\nJohn, Lucy y Ángela investigan el sospechoso apuñalamiento de tres adolescentes. El equipo experimenta dificultades técnicas mientras maneja a un grupo de prisioneros y un animal salvaje.\n\nCanal USA",
+      "description": "20:50 │ EN VIVO AHORA: The Rookie\nJohn, Lucy y Ángela investigan el sospechoso apuñalamiento de tres adolescentes. El equipo experimenta dificultades técnicas mientras maneja a un grupo de prisioneros y un animal salvaje.\n\n21:40 │ A CONTINUACIÓN: The Rookie\nJohn y Celina se encuentran en una situación de rehenes mientras están encubiertos para una iniciativa de seguridad pública. Ángela y Nyla investigan a los sospechosos, Tim desafía las habilidades de toma de decisiones de Lucy.\n\nCanal USA",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "USALA.co (m3u4u)",
       "currentProgram": "The Rookie",
-      "currentProgramDesc": "El equipo se moviliza para localizar a un sospechoso después de que una serie de sucesos mortales afecten a uno de los suyos. Celina asume su primer caso con la ayuda de Bailey.",
+      "currentProgramDesc": "John, Lucy y Ángela investigan el sospechoso apuñalamiento de tres adolescentes. El equipo experimenta dificultades técnicas mientras maneja a un grupo de prisioneros y un animal salvaje.",
       "descriptionBase": "Canal USA"
     },
     {
@@ -587,7 +587,7 @@
       "genres": [
         "Infantil"
       ],
-      "description": "19:13 │ EN VIVO AHORA: Los tipos malos 2\nLos Bad Guys son secuestrados para participar en un atraco a escala mundial ideado por un nuevo equipo de delincuentes: Las Bad Girls.\n\n21:02 │ A CONTINUACIÓN: El Grinch\nCuando todos deciden hacer que la Navidad sea más grande, más ruidosa y más brillante, el descontento Grinch trama un plan para hacerse pasar por Santa Claus, robar la Navidad y silenciar la alegría festiva de una vez por todas.\n\nCanal HBO Family",
+      "description": "19:14 │ EN VIVO AHORA: Los tipos malos 2\nLos Bad Guys son secuestrados para participar en un atraco a escala mundial ideado por un nuevo equipo de delincuentes: Las Bad Girls.\n\n21:02 │ A CONTINUACIÓN: El Grinch\nCuando todos deciden hacer que la Navidad sea más grande, más ruidosa y más brillante, el descontento Grinch trama un plan para hacerse pasar por Santa Claus, robar la Navidad y silenciar la alegría festiva de una vez por todas.\n\nCanal HBO Family",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "HBOFMHD.co (m3u4u)",
       "currentProgram": "Los tipos malos 2",
@@ -618,16 +618,16 @@
       "name": "Nickelodeon",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/nickelodeon_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/nickelodeon_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/1pnaMzcTXU6LmBd9rf4ZvNGBnce.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s1pIx94IaokrvqTC5p4rGuECKbW.jpg",
       "posterShape": "poster",
       "genres": [
         "Infantil"
       ],
-      "description": "20:25 │ EN VIVO AHORA: Henry Danger\nEl Capitán Man ha creado una habitación solo para justicieros en la Man Cueva. Charlotte, Jasper y Schwoz arman una habitación más increíble todavía y, al final, el grupo se enfrenta en una competición por ver quién tiene la mejor habitación.\n\n20:50 │ A CONTINUACIÓN: Fuerza Danger\nLos miembros de Danger Force reciben apodos terribles en las noticias, así que deciden idear un plan para anunciarle al mundo su verdadera identidad.\n\nCanal Nickelodeon",
+      "description": "20:50 │ EN VIVO AHORA: Fuerza Danger\nLos miembros de Danger Force reciben apodos terribles en las noticias, así que deciden idear un plan para anunciarle al mundo su verdadera identidad.\n\n21:15 │ A CONTINUACIÓN: Los Thunderman: Encubiertos\nMax está molesto porque Phoebe se ha aliado en secreto con el Capitán Perfecto y decide buscar un nuevo compañero superhéroe, su mejor amigo Gideon. Las cosas se tuercen cuando Max intenta convertir a Gideon en un superhéroe mejor.\n\nCanal Nickelodeon",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "NKLACHD.ar (m3u4u)",
-      "currentProgram": "Henry Danger",
-      "currentProgramDesc": "El Capitán Man ha creado una habitación solo para justicieros en la Man Cueva. Charlotte, Jasper y Schwoz arman una habitación más increíble todavía y, al final, el grupo se enfrenta en una competición por ver quién tiene la mejor habitación.",
+      "currentProgram": "Fuerza Danger",
+      "currentProgramDesc": "Los miembros de Danger Force reciben apodos terribles en las noticias, así que deciden idear un plan para anunciarle al mundo su verdadera identidad.",
       "descriptionBase": "Canal Nickelodeon"
     },
     {
@@ -641,11 +641,11 @@
       "genres": [
         "Infantil"
       ],
-      "description": "20:30 │ EN VIVO AHORA: PAW Patrol: Patrulla de cachorros\nUn grupo de seis perritos de rescate dirigidos por un chico experto en tecnología llamado Ryder, tienen muchas aventuras con la patrulla de cachorros, ningún trabajo es demasiado grande y ningún cachorro muy pequeño para proteger a la comunidad.\n\n20:50 │ A CONTINUACIÓN: PAW Patrol: Patrulla de cachorros\nLos murciélagos salen de su cueva por una canción de DJ Rubble; una tormenta de viento amenaza a Marshall y a Sensei Yumi.\n\nCanal Nick Jr",
+      "description": "20:50 │ EN VIVO AHORA: PAW Patrol: Patrulla de cachorros\nLos murciélagos salen de su cueva por una canción de DJ Rubble; una tormenta de viento amenaza a Marshall y a Sensei Yumi.\n\n21:05 │ A CONTINUACIÓN: Santiago de los mares\nCuando una tormenta apaga la luz del faro, Santi y sus amigos se apresuran a guiar a Mami y Abuelo de regreso del mar. Santi debe intentar encontrar una manera de salvar el día después de que Enrique despierte a un gigante.\n\nCanal Nick Jr",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "NICKJMH.ar (m3u4u)",
       "currentProgram": "PAW Patrol: Patrulla de cachorros",
-      "currentProgramDesc": "Un grupo de seis perritos de rescate dirigidos por un chico experto en tecnología llamado Ryder, tienen muchas aventuras con la patrulla de cachorros, ningún trabajo es demasiado grande y ningún cachorro muy pequeño para proteger a la comunidad.",
+      "currentProgramDesc": "Los murciélagos salen de su cueva por una canción de DJ Rubble; una tormenta de viento amenaza a Marshall y a Sensei Yumi.",
       "descriptionBase": "Canal Nick Jr"
     },
     {
@@ -659,7 +659,7 @@
       "genres": [
         "Infantil"
       ],
-      "description": "19:25 │ EN VIVO AHORA: La Bella y la bestia\nUna doncella francesa toma el lugar de su padre secuestrado en el castillo encantado de un príncipe embrujado, el amor es lo único que podrá devolverle su forma humana.\n\n20:53 │ A CONTINUACIÓN: Acampados\nXander y Emma se dan cuenta de que dos de sus campistas se enamoran unos de otros. Ravi lleva a Tiffany y a Jorge a una caminata.\n\nCanal Disney Channel",
+      "description": "20:00 │ EN VIVO AHORA: La Bella y la bestia\nUna doncella francesa toma el lugar de su padre secuestrado en el castillo encantado de un príncipe embrujado, el amor es lo único que podrá devolverle su forma humana.\n\n20:53 │ A CONTINUACIÓN: Acampados\nXander y Emma se dan cuenta de que dos de sus campistas se enamoran unos de otros. Ravi lleva a Tiffany y a Jorge a una caminata.\n\nCanal Disney Channel",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "DISNLS.ar (m3u4u)",
       "currentProgram": "La Bella y la bestia",
@@ -708,16 +708,16 @@
       "name": "Cartoonito",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/cartoonito_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/cartoonito_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/q6UJ6xZC7rf7HbVOCYenrS7lrUg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tRo9pMhE2OOrePz4Pw3eirPBnxr.jpg",
       "posterShape": "poster",
       "genres": [
         "Infantil"
       ],
-      "description": "20:00 │ EN VIVO AHORA: Bugs Bunny Builders\n\n21:00 │ A CONTINUACIÓN: Batwheels\n¡Conoce a los geniales héroes con ruedas de Gotham City! ¡Súbete a la nueva serie para niños Batwheels! ¡Bam, Buff, BiBi, Redbird y Wing son los Batwheels que destruyen supervillanos y queman gomas, que trabajan juntos para salvar el día!\n\nCanal Cartoonito",
+      "description": "21:00 │ EN VIVO AHORA: Batwheels\n¡Conoce a los geniales héroes con ruedas de Gotham City! ¡Súbete a la nueva serie para niños Batwheels! ¡Bam, Buff, BiBi, Redbird y Wing son los Batwheels que destruyen supervillanos y queman gomas, que trabajan juntos para salvar el día!\n\n22:00 │ A CONTINUACIÓN: Grizzy and the lemmings\n\nCanal Cartoonito",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "Canal.Cartoonito.(México).mx (src05)",
-      "currentProgram": "Bugs Bunny Builders",
-      "currentProgramDesc": "",
+      "currentProgram": "Batwheels",
+      "currentProgramDesc": "¡Conoce a los geniales héroes con ruedas de Gotham City! ¡Súbete a la nueva serie para niños Batwheels! ¡Bam, Buff, BiBi, Redbird y Wing son los Batwheels que destruyen supervillanos y queman gomas, que trabajan juntos para salvar el día!",
       "descriptionBase": "Canal Cartoonito"
     },
     {
@@ -731,11 +731,11 @@
       "genres": [
         "Infantil"
       ],
-      "description": "20:25 │ EN VIVO AHORA: Trolls: ¡No pierdas el ritmo!\nPeque descubre que desciende de una familia de magos. Se toma muy en serio sus orígenes y se dedica a la magia. Además, en la Semana de Talentos, los Troles mayores muestran sus talentos a los más pequeños.\n\n20:50 │ A CONTINUACIÓN: Trolls: ¡No pierdas el ritmo!\nPoppy y Branch derrotan a la malvada flor gigante que siembra terror en el campo de golf. Además, Satén quiere salir con su nueva amiga, Celeste, pero a Chanel no le cae bien.\n\nCanal Dreamworks",
+      "description": "20:50 │ EN VIVO AHORA: Trolls: ¡No pierdas el ritmo!\nPoppy y Branch derrotan a la malvada flor gigante que siembra terror en el campo de golf. Además, Satén quiere salir con su nueva amiga, Celeste, pero a Chanel no le cae bien.\n\n21:15 │ A CONTINUACIÓN: Un jefe en pañales: De vuelta a los negocios\nEl Consorcio de Ancianos inunda el mercado con un nuevo y esponjoso juguete que tiene a todos como locos.\n\nCanal Dreamworks",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "DREAMWS.co (m3u4u)",
       "currentProgram": "Trolls: ¡No pierdas el ritmo!",
-      "currentProgramDesc": "Peque descubre que desciende de una familia de magos. Se toma muy en serio sus orígenes y se dedica a la magia. Además, en la Semana de Talentos, los Troles mayores muestran sus talentos a los más pequeños.",
+      "currentProgramDesc": "Poppy y Branch derrotan a la malvada flor gigante que siembra terror en el campo de golf. Además, Satén quiere salir con su nueva amiga, Celeste, pero a Chanel no le cae bien.",
       "descriptionBase": "Canal Dreamworks"
     },
     {
@@ -767,7 +767,7 @@
       "genres": [
         "Infantil"
       ],
-      "description": "20:37 │ EN VIVO AHORA: Mike, Lu y Og\nUn estudiante de intercambio buscando aventura llega a una isla apartada.\n\n21:01 │ A CONTINUACIÓN: Sheep en la gran ciudad\nUna oveja a la fuga se esconde en la gran ciudad.\n\nCanal Tooncast",
+      "description": "20:48 │ EN VIVO AHORA: Mike, Lu y Og\nUn estudiante de intercambio buscando aventura llega a una isla apartada.\n\n21:01 │ A CONTINUACIÓN: Sheep en la gran ciudad\nUna oveja a la fuga se esconde en la gran ciudad.\n\nCanal Tooncast",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TOONCST.ar (m3u4u)",
       "currentProgram": "Mike, Lu y Og",
@@ -780,16 +780,16 @@
       "name": "TNT",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/tnt_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/tnt_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/1qKPyYPEbCLnxg6YH7rnguJAQ6O.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/W034dd7w2malON26KWyZm4y37W.jpg",
       "posterShape": "poster",
       "genres": [
         "Cine"
       ],
-      "description": "19:03 │ EN VIVO AHORA: MasterChef Chile\nUn programa que se ha realizado en más de 145 países presenta la versión chilena, donde 15 chefs aficionados y otros seleccionados entre miles competirán por cumplir el sueño de convertirse en el primer MasterChef de Chile.\n\n21:00 │ A CONTINUACIÓN: La momia: La tumba del emperador dragón\nDesde la China ancestral, el despiadado emperador Han era capaz de todo para conseguir el control de la región. Muchos años después, en la década de 1940, se descubre la tumba de Han, y Rick O'Connell y su esposa Evelyn se ven envueltos en un complot para resucitar al emperador y devolverle el poder.\n\nCanal TNT",
+      "description": "21:00 │ EN VIVO AHORA: La momia: La tumba del emperador dragón\nDesde la China ancestral, el despiadado emperador Han era capaz de todo para conseguir el control de la región. Muchos años después, en la década de 1940, se descubre la tumba de Han, y Rick O'Connell y su esposa Evelyn se ven envueltos en un complot para resucitar al emperador y devolverle el poder.\n\n23:07 │ A CONTINUACIÓN: Lucy\nLucy, una joven que ejerce de \"mula\" para unos narcotraficantes, adquiere poderes sobrenaturales tras romperse una de las bolsas de droga que transporta y absorber los estupefacientes.\n\nCanal TNT",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TNTLCHH.co (m3u4u)",
-      "currentProgram": "MasterChef Chile",
-      "currentProgramDesc": "Un programa que se ha realizado en más de 145 países presenta la versión chilena, donde 15 chefs aficionados y otros seleccionados entre miles competirán por cumplir el sueño de convertirse en el primer MasterChef de Chile.",
+      "currentProgram": "La momia: La tumba del emperador dragón",
+      "currentProgramDesc": "Desde la China ancestral, el despiadado emperador Han era capaz de todo para conseguir el control de la región. Muchos años después, en la década de 1940, se descubre la tumba de Han, y Rick O'Connell y su esposa Evelyn se ven envueltos en un complot para resucitar al emperador y devolverle el poder.",
       "descriptionBase": "Canal TNT"
     },
     {
@@ -816,16 +816,16 @@
       "name": "TCM",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/tcm_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/tcm_logo.png",
-      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
+      "background": "https://image.tmdb.org/t/p/w1280/yrRugvRSlou1IBxodPePd9T3vkg.jpg",
       "posterShape": "poster",
       "genres": [
         "Cine"
       ],
-      "description": "18:36 │ EN VIVO AHORA: Trenque Lauquen - Parte 2\nEn medio de todos los misterios explorados, Rafael y Ezequiel comienzan a entender las circunstancias detrás de la desaparición de Laura. Pero surge una nueva incógnita en el pueblo que involucra a una pareja y a su experimento científico.\n\n21:00 │ A CONTINUACIÓN: Medianeras\nUna mujer (Pilar López de Ayala), que acaba de sufrir un rompimiento doloroso, y un diseñador (Javier Drolas) web fóbico viven en el mismo vecindario pero sufren de la soledad urbana.\n\nCanal TCM",
+      "description": "21:00 │ EN VIVO AHORA: Medianeras\nUna mujer (Pilar López de Ayala), que acaba de sufrir un rompimiento doloroso, y un diseñador (Javier Drolas) web fóbico viven en el mismo vecindario pero sufren de la soledad urbana.\n\n22:39 │ A CONTINUACIÓN: El joven Kieslowski\nUna estudiante universitaria queda embarazada de gemelos, después de una aventura de una noche con un compañero virgen.\n\nCanal TCM",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TCML.co (m3u4u)",
-      "currentProgram": "Trenque Lauquen - Parte 2",
-      "currentProgramDesc": "En medio de todos los misterios explorados, Rafael y Ezequiel comienzan a entender las circunstancias detrás de la desaparición de Laura. Pero surge una nueva incógnita en el pueblo que involucra a una pareja y a su experimento científico.",
+      "currentProgram": "Medianeras",
+      "currentProgramDesc": "Una mujer (Pilar López de Ayala), que acaba de sufrir un rompimiento doloroso, y un diseñador (Javier Drolas) web fóbico viven en el mismo vecindario pero sufren de la soledad urbana.",
       "descriptionBase": "Canal TCM"
     },
     {
@@ -852,16 +852,16 @@
       "name": "Studio Universal",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/studio-universal_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/studio-universal_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/xOfSBkiMdfKNYjMGJPdtYDxKOT3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x2WmIj5I5lmur68ZqrDkeQwJhrc.jpg",
       "posterShape": "poster",
       "genres": [
         "Cine"
       ],
-      "description": "19:20 │ EN VIVO AHORA: Navidad en el salón de belleza\nEl romance de una mujer con un carismático director ejecutivo desafía sus pensamientos sobre el amor y la familia.\n\n21:00 │ A CONTINUACIÓN: Santa Tell Me\nUna presentadora de un programa de diseño encuentra una carta de Santa prometiéndole conocer a su verdadero amor en Nochebuena, un hombre llamado Nick, pero conocer a tres personas con el mismo nombre complica su búsqueda.\n\nCanal Studio Universal",
+      "description": "21:00 │ EN VIVO AHORA: Santa Tell Me\nUna presentadora de un programa de diseño encuentra una carta de Santa prometiéndole conocer a su verdadero amor en Nochebuena, un hombre llamado Nick, pero conocer a tres personas con el mismo nombre complica su búsqueda.\n\n22:40 │ A CONTINUACIÓN: Holiday Touchdown: A Chiefs Love Story\nAlana, una gran fanática de los Chiefs, intenta ganar el premio de fanático del año como regalo de Navidad para su familia y, en el camino, se enamora de alguien de la oficina principal de los Chiefs.\n\nCanal Studio Universal",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "STULCOH.co (m3u4u)",
-      "currentProgram": "Navidad en el salón de belleza",
-      "currentProgramDesc": "El romance de una mujer con un carismático director ejecutivo desafía sus pensamientos sobre el amor y la familia.",
+      "currentProgram": "Santa Tell Me",
+      "currentProgramDesc": "Una presentadora de un programa de diseño encuentra una carta de Santa prometiéndole conocer a su verdadero amor en Nochebuena, un hombre llamado Nick, pero conocer a tres personas con el mismo nombre complica su búsqueda.",
       "descriptionBase": "Canal Studio Universal"
     },
     {
@@ -996,16 +996,16 @@
       "name": "HBO",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/hbo_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/hbo_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/f0ACHVpV707zqu4etZrXnWNdSgL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dUqTisBecO8MpjHm3OI0CZnSGVf.jpg",
       "posterShape": "poster",
       "genres": [
         "Premium"
       ],
-      "description": "19:11 │ EN VIVO AHORA: The Beekeeper\nAdam Clay se embarca en la misión de matar a los estafadores que provocaron que su casera se suicidara tras robarle dinero para la beneficencia. Verona, la hija de la casera y agente del FBI, sospecha que el enigmático Adam no es quien asegura ser.\n\n21:00 │ A CONTINUACIÓN: Poseído\nUna pareja que ha perdido a su hija se encuentra con un grupo que afirma poder comunicarse con espíritus del más allá, lo que los lleva a confrontar su dolor y desafíos personales.\n\nCanal HBO",
+      "description": "21:00 │ EN VIVO AHORA: Poseído\nUna pareja que ha perdido a su hija se encuentra con un grupo que afirma poder comunicarse con espíritus del más allá, lo que los lleva a confrontar su dolor y desafíos personales.\n\n22:44 │ A CONTINUACIÓN: Lee Cronin's The Mummy\nLa hija de un periodista desaparece en el desierto sin dejar rastro. Ocho años después, la familia, destrozada, se queda consternada cuando la niña regresa con ellos. Sin embargo, lo que debería ser un reencuentro feliz pronto se convierte en una pesadilla viviente cuando ella comienza a transformarse en algo verdaderamente aterrador.\n\nCanal HBO",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "HBOEHD.co (m3u4u)",
-      "currentProgram": "The Beekeeper",
-      "currentProgramDesc": "Adam Clay se embarca en la misión de matar a los estafadores que provocaron que su casera se suicidara tras robarle dinero para la beneficencia. Verona, la hija de la casera y agente del FBI, sospecha que el enigmático Adam no es quien asegura ser.",
+      "currentProgram": "Poseído",
+      "currentProgramDesc": "Una pareja que ha perdido a su hija se encuentra con un grupo que afirma poder comunicarse con espíritus del más allá, lo que los lleva a confrontar su dolor y desafíos personales.",
       "descriptionBase": "Canal HBO"
     },
     {
@@ -1055,7 +1055,7 @@
       "genres": [
         "Premium"
       ],
-      "description": "19:20 │ EN VIVO AHORA: Háblame\nMía piensa cada día en la muerte de su madre, fallecida en circunstancias poco claras. Un día, ella y su grupo de amigos encuentran una mano embalsamada que permite invocar a los espíritus, pero hay puertas que, una vez abiertas, no se pueden cerrar.\n\n21:00 │ A CONTINUACIÓN: Black Adam\nUnos arqueólogos liberan de su tumba a Black Adam, quien llevaba 5000 años preso tras haber recibido los poderes de los dioses. De nuevo entre los humanos, Black Adam se dispone a imponer su justicia, muy diferente a la del mundo en el que despertó.\n\nCanal HBO Plus",
+      "description": "19:21 │ EN VIVO AHORA: Háblame\nMía piensa cada día en la muerte de su madre, fallecida en circunstancias poco claras. Un día, ella y su grupo de amigos encuentran una mano embalsamada que permite invocar a los espíritus, pero hay puertas que, una vez abiertas, no se pueden cerrar.\n\n21:00 │ A CONTINUACIÓN: Black Adam\nUnos arqueólogos liberan de su tumba a Black Adam, quien llevaba 5000 años preso tras haber recibido los poderes de los dioses. De nuevo entre los humanos, Black Adam se dispone a imponer su justicia, muy diferente a la del mundo en el que despertó.\n\nCanal HBO Plus",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "HBOPPHD.ar (m3u4u)",
       "currentProgram": "Háblame",
@@ -1073,11 +1073,11 @@
       "genres": [
         "Premium"
       ],
-      "description": "20:25 │ EN VIVO AHORA: Twisted Metal\nJohn y Quiet buscan refugio de una peligrosa tormenta en un lugar familiar, y ella reflexiona sobre su pasado.\n\n20:55 │ A CONTINUACIÓN: Twisted Metal\nJohn y Quiet hacen una parada en el camino donde John se reencuentra con un antiguo contacto y Sweet Tooth establece lazos con un nuevo seguidor.\n\nCanal HBO Signature",
+      "description": "20:55 │ EN VIVO AHORA: Twisted Metal\nJohn y Quiet hacen una parada en el camino donde John se reencuentra con un antiguo contacto y Sweet Tooth establece lazos con un nuevo seguidor.\n\n21:28 │ A CONTINUACIÓN: Twisted Metal\nJohn se enfrenta a una decisión definitiva: honrar su pasado o abrazar el futuro.\n\nCanal HBO Signature",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "HBOSLHD.ar (m3u4u)",
       "currentProgram": "Twisted Metal",
-      "currentProgramDesc": "John y Quiet buscan refugio de una peligrosa tormenta en un lugar familiar, y ella reflexiona sobre su pasado.",
+      "currentProgramDesc": "John y Quiet hacen una parada en el camino donde John se reencuentra con un antiguo contacto y Sweet Tooth establece lazos con un nuevo seguidor.",
       "descriptionBase": "Canal HBO Signature"
     },
     {
@@ -1091,7 +1091,7 @@
       "genres": [
         "Infantil"
       ],
-      "description": "19:13 │ EN VIVO AHORA: Los tipos malos 2\nLos Bad Guys son secuestrados para participar en un atraco a escala mundial ideado por un nuevo equipo de delincuentes: Las Bad Girls.\n\n21:02 │ A CONTINUACIÓN: El Grinch\nCuando todos deciden hacer que la Navidad sea más grande, más ruidosa y más brillante, el descontento Grinch trama un plan para hacerse pasar por Santa Claus, robar la Navidad y silenciar la alegría festiva de una vez por todas.\n\nCanal HBO Family",
+      "description": "19:14 │ EN VIVO AHORA: Los tipos malos 2\nLos Bad Guys son secuestrados para participar en un atraco a escala mundial ideado por un nuevo equipo de delincuentes: Las Bad Girls.\n\n21:02 │ A CONTINUACIÓN: El Grinch\nCuando todos deciden hacer que la Navidad sea más grande, más ruidosa y más brillante, el descontento Grinch trama un plan para hacerse pasar por Santa Claus, robar la Navidad y silenciar la alegría festiva de una vez por todas.\n\nCanal HBO Family",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "HBOFMHD.co (m3u4u)",
       "currentProgram": "Los tipos malos 2",
@@ -1212,16 +1212,16 @@
       "name": "Universal Cinema",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/universal-cin_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/universal-cin_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/qsxhnirlp7y4Ae9bd11oYJSX59j.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
       "posterShape": "poster",
       "genres": [
         "Premium"
       ],
-      "description": "19:30 │ EN VIVO AHORA: Trolls 2: Gira mundial\nCuando un rey y una reina del rock and roll se disponen a destruir otras formas de música, Poppy y Branch se embarcan en una osada misión de unir a seis tribus de trolls diferentes para salvar las diversas melodías y evitar que se extingan.\n\n21:00 │ A CONTINUACIÓN: Entre navajas y secretos\nBenoit Blanc, un detective implacable, investiga la muerte de un anciano escritor de novelas policíacas en la mansión del difunto. Benoit tendrá que sortear las trampas y mentiras que la excéntrica familia y los sirvientes del novelista han urdido.\n\nCanal Universal Cinema",
+      "description": "21:00 │ EN VIVO AHORA: Entre navajas y secretos\nBenoit Blanc, un detective implacable, investiga la muerte de un anciano escritor de novelas policíacas en la mansión del difunto. Benoit tendrá que sortear las trampas y mentiras que la excéntrica familia y los sirvientes del novelista han urdido.\n\n23:10 │ A CONTINUACIÓN: The Karate Kid\nLas habilidades de lucha de Dre Parker no son rivales para Cheng, el acosador de la escuela. Dre conoce al Sr. Han, un empleado de mantenimiento y maestro de artes marciales. El Sr. Han enseña kung-fu a Dre para que sea capaz de enfrentarse a Cheng.\n\nCanal Universal Cinema",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "UNICI.co (m3u4u)",
-      "currentProgram": "Trolls 2: Gira mundial",
-      "currentProgramDesc": "Cuando un rey y una reina del rock and roll se disponen a destruir otras formas de música, Poppy y Branch se embarcan en una osada misión de unir a seis tribus de trolls diferentes para salvar las diversas melodías y evitar que se extingan.",
+      "currentProgram": "Entre navajas y secretos",
+      "currentProgramDesc": "Benoit Blanc, un detective implacable, investiga la muerte de un anciano escritor de novelas policíacas en la mansión del difunto. Benoit tendrá que sortear las trampas y mentiras que la excéntrica familia y los sirvientes del novelista han urdido.",
       "descriptionBase": "Canal Universal Cinema"
     },
     {
@@ -1230,16 +1230,16 @@
       "name": "ESPN deportes",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/espn-depor_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/espn-depor_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/kF0fWPqBhbIODL9cAiWpOnAryP.jpg",
+      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
       "posterShape": "poster",
       "genres": [
         "Deportes"
       ],
-      "description": "20:00 │ EN VIVO AHORA: SportsCenter\nLas últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.\n\n21:00 │ A CONTINUACIÓN: Es así y punto\nSe discuten los temas más controvertidos del momento, y se analizan y desvelan todos los ángulos de esas noticias que importan a los fanáticos del deporte.\n\nCanal ESPN Deportes",
+      "description": "21:00 │ EN VIVO AHORA: Es así y punto\nSe discuten los temas más controvertidos del momento, y se analizan y desvelan todos los ángulos de esas noticias que importan a los fanáticos del deporte.\n\n22:00 │ A CONTINUACIÓN: Ahora o nunca\nShow que mezcla la cultura y el deporte. Un repaso por los más recientes titulares deportivos, lo último en películas, música, esports, el mundo de las celebridades y mucho más.\n\nCanal ESPN Deportes",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "ESPND.mx (m3u4u)",
-      "currentProgram": "SportsCenter",
-      "currentProgramDesc": "Las últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.",
+      "currentProgram": "Es así y punto",
+      "currentProgramDesc": "Se discuten los temas más controvertidos del momento, y se analizan y desvelan todos los ángulos de esas noticias que importan a los fanáticos del deporte.",
       "descriptionBase": "Canal ESPN Deportes"
     },
     {
@@ -1253,7 +1253,7 @@
       "genres": [
         "Deportes"
       ],
-      "description": "19:30 │ EN VIVO AHORA: SportsCenter\nLas últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.\n\n22:00 │ A CONTINUACIÓN: ESPN F10\nLos fines de semana se llenan de fútbol. Tras la finalización del partido de la fecha de la Copa de la Liga Profesional del fútbol argentino, llega el mejor análisis.\n\nCanal ESPN",
+      "description": "21:00 │ EN VIVO AHORA: SportsCenter\nLas últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.\n\n22:00 │ A CONTINUACIÓN: ESPN F10\nLos fines de semana se llenan de fútbol. Tras la finalización del partido de la fecha de la Copa de la Liga Profesional del fútbol argentino, llega el mejor análisis.\n\nCanal ESPN",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "ESPARH.ar (m3u4u)",
       "currentProgram": "SportsCenter",
@@ -1266,16 +1266,16 @@
       "name": "ESPN Oeste",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/espn_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/espn_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/kF0fWPqBhbIODL9cAiWpOnAryP.jpg",
+      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
       "posterShape": "poster",
       "genres": [
         "Deportes"
       ],
-      "description": "20:00 │ EN VIVO AHORA: SportsCenter\nLas últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.\n\n21:00 │ A CONTINUACIÓN: Fútbol UEFA Europa League\nToda la acción de la jornada 6 de la UEFA Europa League 2026-27. Real Sociedad (España) recibe a Torreense (Portugal). Desde el Estadio Anoeta, en San Sebastián, España.\n\nCanal ESPN Oeste",
+      "description": "21:00 │ EN VIVO AHORA: Fútbol UEFA Europa League\nToda la acción de la jornada 6 de la UEFA Europa League 2026-27. Real Sociedad (España) recibe a Torreense (Portugal). Desde el Estadio Anoeta, en San Sebastián, España.\n\n23:00 │ A CONTINUACIÓN: SportsCenter\nLas últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.\n\nCanal ESPN Oeste",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "ESPNM.mx (m3u4u)",
-      "currentProgram": "SportsCenter",
-      "currentProgramDesc": "Las últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.",
+      "currentProgram": "Fútbol UEFA Europa League",
+      "currentProgramDesc": "Toda la acción de la jornada 6 de la UEFA Europa League 2026-27. Real Sociedad (España) recibe a Torreense (Portugal). Desde el Estadio Anoeta, en San Sebastián, España.",
       "descriptionBase": "Canal ESPN Oeste"
     },
     {
@@ -1307,11 +1307,11 @@
       "genres": [
         "Deportes"
       ],
-      "description": "20:00 │ EN VIVO AHORA: ESPN KnockOut\nCiclo de boxeo con los mejores combates en directo y en español para toda Latinoamérica en ESPN.\n\n21:00 │ A CONTINUACIÓN: ESPN KnockOut\nErik Miloc (12-0-1, 11 KOs) se enfrenta a Samuel Avendaño (9-2-0, 7 KOs) en un combate peso mediano a 10 rounds. Desde el Ros Tower Hotel, en Rosario, Argentina.\n\nCanal ESPN 2",
+      "description": "21:00 │ EN VIVO AHORA: ESPN KnockOut\nErik Miloc (12-0-1, 11 KOs) se enfrenta a Samuel Avendaño (9-2-0, 7 KOs) en un combate peso mediano a 10 rounds. Desde el Ros Tower Hotel, en Rosario, Argentina.\n\n00:00 │ A CONTINUACIÓN: Golf\nAcción de golf clásico de los archivos de ESPN.\n\nCanal ESPN 2",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "ESP2SH.ar (m3u4u)",
       "currentProgram": "ESPN KnockOut",
-      "currentProgramDesc": "Ciclo de boxeo con los mejores combates en directo y en español para toda Latinoamérica en ESPN.",
+      "currentProgramDesc": "Erik Miloc (12-0-1, 11 KOs) se enfrenta a Samuel Avendaño (9-2-0, 7 KOs) en un combate peso mediano a 10 rounds. Desde el Ros Tower Hotel, en Rosario, Argentina.",
       "descriptionBase": "Canal ESPN 2"
     },
     {
@@ -1325,11 +1325,11 @@
       "genres": [
         "Deportes"
       ],
-      "description": "19:00 │ EN VIVO AHORA: Fútbol Universitario Masculino\nDesde WakeMed Soccer Park en Cary, N.C.\n\n21:00 │ A CONTINUACIÓN: Acción de la NBA\nPrograma semanal con reportajes, entrevistas y toda la información de la liga de baloncesto más espectacular: la NBA. Incluye resúmenes de los partidos de la jornada y entrevistas a los personajes más destacados.\n\nCanal ESPN 3",
+      "description": "21:00 │ EN VIVO AHORA: Acción de la NBA\nPrograma semanal con reportajes, entrevistas y toda la información de la liga de baloncesto más espectacular: la NBA. Incluye resúmenes de los partidos de la jornada y entrevistas a los personajes más destacados.\n\n21:30 │ A CONTINUACIÓN: Fútbol Universitario Masculino\nDesde WakeMed Soccer Park en Cary, N.C.\n\nCanal ESPN 3",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "ESPN3AN.co (m3u4u)",
-      "currentProgram": "Fútbol Universitario Masculino",
-      "currentProgramDesc": "Desde WakeMed Soccer Park en Cary, N.C.",
+      "currentProgram": "Acción de la NBA",
+      "currentProgramDesc": "Programa semanal con reportajes, entrevistas y toda la información de la liga de baloncesto más espectacular: la NBA. Incluye resúmenes de los partidos de la jornada y entrevistas a los personajes más destacados.",
       "descriptionBase": "Canal ESPN 3"
     },
     {
@@ -1361,7 +1361,7 @@
       "genres": [
         "Deportes"
       ],
-      "description": "18:30 │ EN VIVO AHORA: ESPN 5 Sur\n\n05:55 │ A CONTINUACIÓN: Premier League Preview Show\nAdelanto de próximos partidos de la Liga Premier.\n\nCanal ESPN 5",
+      "description": "21:00 │ EN VIVO AHORA: ESPN 5 Sur\n\n05:55 │ A CONTINUACIÓN: Premier League Preview Show\nAdelanto de próximos partidos de la Liga Premier.\n\nCanal ESPN 5",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "ESPN5SH.co (m3u4u)",
       "currentProgram": "ESPN 5 Sur",
@@ -1379,11 +1379,11 @@
       "genres": [
         "Deportes"
       ],
-      "description": "20:00 │ EN VIVO AHORA: UEFA Champions League Highlights\nResultados y las mejores jugadas de la Copa UEFA de clubes Campeones.\n\n21:00 │ A CONTINUACIÓN: PGA Tour Highlights\nCobertura del PGA TOUR, con la participación de golfistas profesionales.\n\nCanal ESPN 6",
+      "description": "21:00 │ EN VIVO AHORA: PGA Tour Highlights\nCobertura del PGA TOUR, con la participación de golfistas profesionales.\n\n22:00 │ A CONTINUACIÓN: 2026 FedExCup Playoffs Official Film\nUn repaso a los tres últimos torneos de la temporada 2026 del PGA Tour, con cobertura exclusiva del Tour Championship.\n\nCanal ESPN 6",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "ESPN6SH.co (m3u4u)",
-      "currentProgram": "UEFA Champions League Highlights",
-      "currentProgramDesc": "Resultados y las mejores jugadas de la Copa UEFA de clubes Campeones.",
+      "currentProgram": "PGA Tour Highlights",
+      "currentProgramDesc": "Cobertura del PGA TOUR, con la participación de golfistas profesionales.",
       "descriptionBase": "Canal ESPN 6"
     },
     {
@@ -1469,11 +1469,11 @@
       "genres": [
         "Deportes"
       ],
-      "description": "20:30 │ EN VIVO AHORA: Puro Concepto\nTodo el análisis profundo de fútbol y entrevistas a figuras relevantes del deporte.\n\n21:00 │ A CONTINUACIÓN: De Fútbol Se Habla Así Colombia\nColombia vuelve a ilusionarse: sigue cada paso de La Tricolor y toda la emoción del Mundial 2026 con la mejor cobertura y la conducción de Tito Puccetti.\n\nCanal ESPN 7",
+      "description": "21:00 │ EN VIVO AHORA: De Fútbol Se Habla Así Colombia\nColombia vuelve a ilusionarse: sigue cada paso de La Tricolor y toda la emoción del Mundial 2026 con la mejor cobertura y la conducción de Tito Puccetti.\n\n22:00 │ A CONTINUACIÓN: DSPORTS Noticias\nEl noticiero más completo con toda la actualidad deportiva de Colombia y el resto del mundo.\n\nCanal ESPN 7",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "SPOCOHD.co (m3u4u)",
-      "currentProgram": "Puro Concepto",
-      "currentProgramDesc": "Todo el análisis profundo de fútbol y entrevistas a figuras relevantes del deporte.",
+      "currentProgram": "De Fútbol Se Habla Así Colombia",
+      "currentProgramDesc": "Colombia vuelve a ilusionarse: sigue cada paso de La Tricolor y toda la emoción del Mundial 2026 con la mejor cobertura y la conducción de Tito Puccetti.",
       "descriptionBase": "Canal ESPN 7"
     },
     {
@@ -1518,16 +1518,16 @@
       "name": "CNN Internacional",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/cnn_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/cnn_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/zV0DgWDx3vNqG6HZzm8NlbrqDNf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nFnzqHuiKF7mLjGb9GFKZ7SeuoB.jpg",
       "posterShape": "poster",
       "genres": [
         "Noticias"
       ],
-      "description": "20:00 │ EN VIVO AHORA: Erin Burnett OutFront\nErin Burnett stays ahead of the headlines, delivering a show that's in-depth and informative with compelling interviews, lively debates and analysis of situations.\n\n21:00 │ A CONTINUACIÓN: Anderson Cooper 360\nAnderson Cooper goes beyond the headlines with in-depth reporting and investigations; Anderson keeps his commitment to holding those in power accountable; joining him are guests that frequently include political and legal analysts.\n\nCanal CNN Internacional",
+      "description": "21:00 │ EN VIVO AHORA: Anderson Cooper 360\nAnderson Cooper goes beyond the headlines with in-depth reporting and investigations; Anderson keeps his commitment to holding those in power accountable; joining him are guests that frequently include political and legal analysts.\n\n22:00 │ A CONTINUACIÓN: The Source With Kaitlan Collins\nKaitlan Collins is chasing the facts, asking the tough questions and connecting with her sources.\n\nCanal CNN Internacional",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "CNNHDC.mx (m3u4u)",
-      "currentProgram": "Erin Burnett OutFront",
-      "currentProgramDesc": "Erin Burnett stays ahead of the headlines, delivering a show that's in-depth and informative with compelling interviews, lively debates and analysis of situations.",
+      "currentProgram": "Anderson Cooper 360",
+      "currentProgramDesc": "Anderson Cooper goes beyond the headlines with in-depth reporting and investigations; Anderson keeps his commitment to holding those in power accountable; joining him are guests that frequently include political and legal analysts.",
       "descriptionBase": "Canal CNN Internacional"
     },
     {
@@ -1541,11 +1541,11 @@
       "genres": [
         "Noticias"
       ],
-      "description": "20:00 │ EN VIVO AHORA: Directo USA\nSu conexión directa con Estados Unidos desde el centro del poder político en Washington, D. C.\n\n21:00 │ A CONTINUACIÓN: CNN negocios\nEspacio de conversación alrededor del volátil mundo empresarial y económico.\n\nCanal CNN en Español",
+      "description": "21:00 │ EN VIVO AHORA: CNN negocios\nEspacio de conversación alrededor del volátil mundo empresarial y económico.\n\n22:00 │ A CONTINUACIÓN: Conclusiones\nUn programa de análisis que monitorea los acontecimientos claves del día, que combina un análisis profundo con expertos, los protagonistas de los sucesos más destacados de la jornada y conclusiones que ayudan a evaluar el impacto de las noticias.\n\nCanal CNN en Español",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "CNNL.co (m3u4u)",
-      "currentProgram": "Directo USA",
-      "currentProgramDesc": "Su conexión directa con Estados Unidos desde el centro del poder político en Washington, D. C.",
+      "currentProgram": "CNN negocios",
+      "currentProgramDesc": "Espacio de conversación alrededor del volátil mundo empresarial y económico.",
       "descriptionBase": "Canal CNN en Español"
     },
     {
@@ -1554,16 +1554,16 @@
       "name": "RT",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/russia-today_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/russia-today_logo.png",
-      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
+      "background": "https://image.tmdb.org/t/p/w1280/w5E75gF48xNfKXmBIsbWhiINwsi.jpg",
       "posterShape": "poster",
       "genres": [
         "Noticias"
       ],
-      "description": "20:30 │ EN VIVO AHORA: RT Reporta\nUn programa que permite conocer, a través de la mirada de los periodistas, lo que ocurre delante y detrás de las cámaras en cada lugar del mundo donde se suceden los hechos que se transformarán en noticia.\n\n21:00 │ A CONTINUACIÓN: Noticias\nLa mejor información nacional e internacional.\n\nCanal RT",
+      "description": "21:00 │ EN VIVO AHORA: Noticias\nLa mejor información nacional e internacional.\n\n21:30 │ A CONTINUACIÓN: El Zoom\nPrograma de análisis e investigación en el que se contemplan los temas más candentes del acontecer internacional.\n\nCanal RT",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "RTSPAN.ar (m3u4u)",
-      "currentProgram": "RT Reporta",
-      "currentProgramDesc": "Un programa que permite conocer, a través de la mirada de los periodistas, lo que ocurre delante y detrás de las cámaras en cada lugar del mundo donde se suceden los hechos que se transformarán en noticia.",
+      "currentProgram": "Noticias",
+      "currentProgramDesc": "La mejor información nacional e internacional.",
       "descriptionBase": "Canal RT"
     },
     {
@@ -1572,16 +1572,16 @@
       "name": "TeleSur",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/telesur_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/telesur_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/zJpPlGCGUVFtTtODrm1WgCK1TpP.jpg",
+      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
       "posterShape": "poster",
       "genres": [
         "Noticias"
       ],
-      "description": "19:30 │ EN VIVO AHORA: Edición central\nEl resumen informativo más completo de las noticias del día sobre el acontecer de América Latina y el resto del mundo, con perspectiva latinoamericana.\n\n21:00 │ A CONTINUACIÓN: El Mundo desde el Sur\nSe analizan los temas más destacados del día desde la óptica del sur, permitiendo problematizar sobre esas aristas.\n\nCanal TeleSur",
+      "description": "21:00 │ EN VIVO AHORA: El Mundo desde el Sur\nSe analizan los temas más destacados del día desde la óptica del sur, permitiendo problematizar sobre esas aristas.\n\n21:30 │ A CONTINUACIÓN: Notables\nUn espacio en el que se analizan los sucesos mundiales en profundidad.\n\nCanal TeleSur",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TELESUR.ar (m3u4u)",
-      "currentProgram": "Edición central",
-      "currentProgramDesc": "El resumen informativo más completo de las noticias del día sobre el acontecer de América Latina y el resto del mundo, con perspectiva latinoamericana.",
+      "currentProgram": "El Mundo desde el Sur",
+      "currentProgramDesc": "Se analizan los temas más destacados del día desde la óptica del sur, permitiendo problematizar sobre esas aristas.",
       "descriptionBase": "Canal TeleSur"
     },
     {
@@ -1590,16 +1590,16 @@
       "name": "DW America",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/dw_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/dw_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/tD8BvvuZV7dR2NYvs5mVwsYrPK4.jpg",
+      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
       "posterShape": "poster",
       "genres": [
         "Noticias"
       ],
-      "description": "20:30 │ EN VIVO AHORA: Zona docu\nHistorias de distintos temas de diversas partes del mundo que dan énfasis en sus aspectos y características principales.\n\n21:00 │ A CONTINUACIÓN: DW Noticias\nExplicaciones detalladas, análisis competentes, cobertura de la actualidad mundial: política, negocios, deporte y cultura. Perspectivas fascinantes más allá de los titulares. Atando cabos para espectadores de todo el mundo.\n\nCanal DW America",
+      "description": "21:00 │ EN VIVO AHORA: DW Noticias\nExplicaciones detalladas, análisis competentes, cobertura de la actualidad mundial: política, negocios, deporte y cultura. Perspectivas fascinantes más allá de los titulares. Atando cabos para espectadores de todo el mundo.\n\n21:30 │ A CONTINUACIÓN: Economía\nInformación económica detallada y de última hora de Alemania, Europa y América Latina.\n\nCanal DW America",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "DWLA.ar (m3u4u)",
-      "currentProgram": "Zona docu",
-      "currentProgramDesc": "Historias de distintos temas de diversas partes del mundo que dan énfasis en sus aspectos y características principales.",
+      "currentProgram": "DW Noticias",
+      "currentProgramDesc": "Explicaciones detalladas, análisis competentes, cobertura de la actualidad mundial: política, negocios, deporte y cultura. Perspectivas fascinantes más allá de los titulares. Atando cabos para espectadores de todo el mundo.",
       "descriptionBase": "Canal DW America"
     },
     {
@@ -1662,16 +1662,16 @@
       "name": "History",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/history_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/history_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/bfwtYagNlvS9SOurY5oAhzEHeaJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zzZzApaNDa2IxQUWo8x3Rbgs7iW.jpg",
       "posterShape": "poster",
       "genres": [
         "Mundo"
       ],
-      "description": "20:00 │ EN VIVO AHORA: History's Greatest Machines With Dolph Lundgren\nA veces, la ciencia espacial sí que es algo complicado, pero con un toque especial. Los cohetes que transformaron la guerra, la exploración y el potencial humano, desde la antigua artillería coreana Hwacha hasta el cohete lunar Saturno V.\n\n20:55 │ A CONTINUACIÓN: El precio de la historia\nEsta serie abre las puertas de una casa de empeño manejada por una familia en Las Vegas, en donde tres generaciones de la familia Harrison tienen una vista aguda para distinguir entre una pieza real o una imitación. Los objetos que llevan los clientes peculiares varían, pueden ser históricos o poco conocidos, es a discreción de los chicos del Gold & Silver Pawn Shop a veces con la ayuda de expertos revelar el valor de la prenda en ocasiones es sorprendente.\n\nCanal History",
+      "description": "20:55 │ EN VIVO AHORA: El precio de la historia\nEsta serie abre las puertas de una casa de empeño manejada por una familia en Las Vegas, en donde tres generaciones de la familia Harrison tienen una vista aguda para distinguir entre una pieza real o una imitación. Los objetos que llevan los clientes peculiares varían, pueden ser históricos o poco conocidos, es a discreción de los chicos del Gold & Silver Pawn Shop a veces con la ayuda de expertos revelar el valor de la prenda en ocasiones es sorprendente.\n\n21:50 │ A CONTINUACIÓN: Lo mejor de El precio de la historia\nRick busca cambiar 90,000 dólares en oro por un clásico Roadster de 1932, y una guitarra por una extremadamente rara arma de doble cañón del siglo XVIII.\n\nCanal History",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "HISTSOU.ar (m3u4u)",
-      "currentProgram": "History's Greatest Machines With Dolph Lundgren",
-      "currentProgramDesc": "A veces, la ciencia espacial sí que es algo complicado, pero con un toque especial. Los cohetes que transformaron la guerra, la exploración y el potencial humano, desde la antigua artillería coreana Hwacha hasta el cohete lunar Saturno V.",
+      "currentProgram": "El precio de la historia",
+      "currentProgramDesc": "Esta serie abre las puertas de una casa de empeño manejada por una familia en Las Vegas, en donde tres generaciones de la familia Harrison tienen una vista aguda para distinguir entre una pieza real o una imitación. Los objetos que llevan los clientes peculiares varían, pueden ser históricos o poco conocidos, es a discreción de los chicos del Gold & Silver Pawn Shop a veces con la ayuda de expertos revelar el valor de la prenda en ocasiones es sorprendente.",
       "descriptionBase": "Canal History"
     },
     {
@@ -1680,16 +1680,16 @@
       "name": "Discovery Turbo",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/turbo_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/turbo_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/evLSVJXfj8EyRhpESoliYMgFyGb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3YGRMxGJ1LuxfmkIzsyp6kPf5TB.jpg",
       "posterShape": "poster",
       "genres": [
         "Mundo"
       ],
-      "description": "20:24 │ EN VIVO AHORA: Las mecánicas\nLas chicas traen dos vehículos, un Mercedes GLC con suspensión nueva y otros adornos, y un BMW Z4 realmente genial que necesita un poco de mantenimiento debajo del capó.\n\n20:48 │ A CONTINUACIÓN: Diesel Dave\nHeavy D asombra a los mecánicos con su última construcción: un tanque. Aunque tiene grandes planes para la máquina, primero debe encontrar un motor que la vuelva a poner en movimiento.\n\nCanal Discovery Turbo",
+      "description": "20:48 │ EN VIVO AHORA: Diesel Dave\nHeavy D asombra a los mecánicos con su última construcción: un tanque. Aunque tiene grandes planes para la máquina, primero debe encontrar un motor que la vuelva a poner en movimiento.\n\n21:33 │ A CONTINUACIÓN: Te debo una: Celebridades y autos\nJuan Diego Martínez Álvarez es el mexicano más joven en escalar el monte Everest. La hazaña no habría sido posible sin César, su entrenador personal, que no dudó de que podía lograrlo. Juan quiere agradecerle al transformar su Toyota Corolla 2007.\n\nCanal Discovery Turbo",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "DTURBOL.ar (m3u4u)",
-      "currentProgram": "Las mecánicas",
-      "currentProgramDesc": "Las chicas traen dos vehículos, un Mercedes GLC con suspensión nueva y otros adornos, y un BMW Z4 realmente genial que necesita un poco de mantenimiento debajo del capó.",
+      "currentProgram": "Diesel Dave",
+      "currentProgramDesc": "Heavy D asombra a los mecánicos con su última construcción: un tanque. Aunque tiene grandes planes para la máquina, primero debe encontrar un motor que la vuelva a poner en movimiento.",
       "descriptionBase": "Canal Discovery Turbo"
     },
     {
@@ -1698,16 +1698,16 @@
       "name": "H2",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/h2_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/h2_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/eq0N54GnErEcTJtTWu7UOzqfKPp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/a9z5XtqNO76t8Aw0j4xXExp1GmA.jpg",
       "posterShape": "poster",
       "genres": [
         "Mundo"
       ],
-      "description": "20:35 │ EN VIVO AHORA: Testigo de la historia\nTheo Wilson viaja en el tiempo a 1889 a las bucólicas orillas del río Johnstown, Pensilvania, donde está a punto de desencadenarse la mayor inundación en la historia de los Estados Unidos.\n\n21:00 │ A CONTINUACIÓN: El peregrino\nVisitamos a las extraordinarias iglesias subterráneas etíopes, construidas en un solo bloque para evitar los ataques. Con motivo de la Epifanía, un recorrido por las ciudades sagradas en las que se dan cita cientos de miles de fieles.\n\nCanal H2",
+      "description": "21:00 │ EN VIVO AHORA: El peregrino\nVisitamos a las extraordinarias iglesias subterráneas etíopes, construidas en un solo bloque para evitar los ataques. Con motivo de la Epifanía, un recorrido por las ciudades sagradas en las que se dan cita cientos de miles de fieles.\n\n21:55 │ A CONTINUACIÓN: Milagros Decodificados\nUna hostia parece haber sangrado y revoluciona a la Ciudad de México; la aparición de una misteriosa imagen de la Virgen María moviliza al pueblo argentino; el Señor Caído de Monserrate es el símbolo espiritual de todo Colombia.\n\nCanal H2",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "H2LAT.ar (m3u4u)",
-      "currentProgram": "Testigo de la historia",
-      "currentProgramDesc": "Theo Wilson viaja en el tiempo a 1889 a las bucólicas orillas del río Johnstown, Pensilvania, donde está a punto de desencadenarse la mayor inundación en la historia de los Estados Unidos.",
+      "currentProgram": "El peregrino",
+      "currentProgramDesc": "Visitamos a las extraordinarias iglesias subterráneas etíopes, construidas en un solo bloque para evitar los ataques. Con motivo de la Epifanía, un recorrido por las ciudades sagradas en las que se dan cita cientos de miles de fieles.",
       "descriptionBase": "Canal H2"
     },
     {
@@ -1716,16 +1716,16 @@
       "name": "TLC",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/discovery-tlc_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/discovery-tlc_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/g4MWOipaxFk1r3pWdZov2fqmT0l.jpg",
+      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
       "posterShape": "poster",
       "genres": [
         "Mundo"
       ],
-      "description": "20:00 │ EN VIVO AHORA: Todo en 90 días: Solteros otra vez\nCésar se pone en contacto con Alona. Debbie empaca el resto de sus pertenencias y se dirige a Canadá con Tony. Tiffany se reúne con Ronald en Sudáfrica. La madre de Mike confronta a Natalie.\n\n20:48 │ A CONTINUACIÓN: Jay y Pamela\nEl hermano de Pamela dice que asistirá a la boda, pero Jay se muestra escéptico y le preocupa que Pamela se haga ilusiones. Rafael y René tienen grandes dudas sobre el anuncio de Jay y Pamela sobre el departamento.\n\nCanal TLC",
+      "description": "20:48 │ EN VIVO AHORA: Jay y Pamela\nEl hermano de Pamela dice que asistirá a la boda, pero Jay se muestra escéptico y le preocupa que Pamela se haga ilusiones. Rafael y René tienen grandes dudas sobre el anuncio de Jay y Pamela sobre el departamento.\n\n21:37 │ A CONTINUACIÓN: Jay y Pamela\nEl día que alguna vez pensaron que era imposible finalmente ha llegado. Jay y Pamela se van a casar, pero la cuestión de quién llevará a Pamela al altar sigue en el aire.\n\nCanal TLC",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TLCLASP.co (m3u4u)",
-      "currentProgram": "Todo en 90 días: Solteros otra vez",
-      "currentProgramDesc": "César se pone en contacto con Alona. Debbie empaca el resto de sus pertenencias y se dirige a Canadá con Tony. Tiffany se reúne con Ronald en Sudáfrica. La madre de Mike confronta a Natalie.",
+      "currentProgram": "Jay y Pamela",
+      "currentProgramDesc": "El hermano de Pamela dice que asistirá a la boda, pero Jay se muestra escéptico y le preocupa que Pamela se haga ilusiones. Rafael y René tienen grandes dudas sobre el anuncio de Jay y Pamela sobre el departamento.",
       "descriptionBase": "Canal TLC"
     },
     {
@@ -1752,16 +1752,16 @@
       "name": "Discovery World",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/discovery-w_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/discovery-w_logo.png",
-      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
+      "background": "https://image.tmdb.org/t/p/w1280/5lbZHIGhjsKhR2aLuB1KwjVSf7d.jpg",
       "posterShape": "poster",
       "genres": [
         "Mundo"
       ],
-      "description": "20:36 │ EN VIVO AHORA: El mejor hotel\nBrooke y Chris viajan a Vancouver, Canadá, de vacaciones, siendo la primera vez que viajan al extranjero.\n\n21:00 │ A CONTINUACIÓN: Pioneros de Polonia\nLos hombres que queman carbón en Bieszczady viven cubiertos de hollín y trabajan en condiciones difíciles. El humo constante, las altas temperaturas y el exceso de trabajo hacen que esta profesión no sea apta para cualquiera.\n\nCanal Discovery World",
+      "description": "21:00 │ EN VIVO AHORA: Pioneros de Polonia\nLos hombres que queman carbón en Bieszczady viven cubiertos de hollín y trabajan en condiciones difíciles. El humo constante, las altas temperaturas y el exceso de trabajo hacen que esta profesión no sea apta para cualquiera.\n\n21:48 │ A CONTINUACIÓN: Buying Alaska\nJackson Meyer, un piloto con licencia, y su esposa Kandi, buscan una cabaña remota en Seldovia.\n\nCanal Discovery World",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "DWRLDHD.ar (m3u4u)",
-      "currentProgram": "El mejor hotel",
-      "currentProgramDesc": "Brooke y Chris viajan a Vancouver, Canadá, de vacaciones, siendo la primera vez que viajan al extranjero.",
+      "currentProgram": "Pioneros de Polonia",
+      "currentProgramDesc": "Los hombres que queman carbón en Bieszczady viven cubiertos de hollín y trabajan en condiciones difíciles. El humo constante, las altas temperaturas y el exceso de trabajo hacen que esta profesión no sea apta para cualquiera.",
       "descriptionBase": "Canal Discovery World"
     },
     {
