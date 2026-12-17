@@ -6,7 +6,7 @@
     },
             {
       "title": "Star Channel HD",
-      "url": "http://38.226.49.253:8000/play/a06q/index.m3u8?hls"
+      "url": "http://190.211.172.154:8965/play/a02z/index.m3u8"
     },
         {
       "title": "Star Channel DD",
@@ -14,7 +14,11 @@
     },
         {
       "title": "Star Channel SD",
-      "url": "http://190.60.45.197:2222/play/a02g/index.m3u8?hls"
+      "url": "http://15.204.246.24:8080/STARCHANNELHD/index.m3u8"
+    },
+            {
+      "title": "Star Channel SD",
+      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8"
     }
   ]
 }
