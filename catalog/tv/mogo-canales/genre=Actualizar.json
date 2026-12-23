@@ -24,16 +24,16 @@
       "name": "Televen",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/televen_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/televen_logo.png",
-      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
+      "background": "https://image.tmdb.org/t/p/w1280/96ceUBOBx8QTcUJDRUx27ruhdtd.jpg",
       "posterShape": "poster",
       "genres": [
         "Nacional"
       ],
-      "description": "01:30 │ EN VIVO AHORA: El noticiero - Emisión meridiana\nNoticiero\n\n04:15 │ A CONTINUACIÓN: La bomba\nMagazine\n\nCanal Televen",
+      "description": "04:15 │ EN VIVO AHORA: La bomba\nMagazine\n\nCanal Televen",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TELEVEN.ve (src09)",
-      "currentProgram": "El noticiero - Emisión meridiana",
-      "currentProgramDesc": "Noticiero",
+      "currentProgram": "La bomba",
+      "currentProgramDesc": "Magazine",
       "descriptionBase": "Canal Televen"
     },
     {
@@ -101,11 +101,11 @@
       "genres": [
         "Entretenimiento"
       ],
-      "description": "03:41 │ EN VIVO AHORA: The Big Bang Theory\nLeonard compra una mesa para el comedor y ahora Sheldon debe evaluar los cambios en su vida. Por otro lado, Bernadette se siente triste porque Wolowitz podría regresar al espacio.\n\n04:02 │ A CONTINUACIÓN: The Big Bang Theory\nTras una pelea con Sheldon, Howard decide llevarlo a la sede central de la NASA, en Houston. Por otro lado, Amy intenta encontrar una chica para Raj.\n\nCanal Warner Channel",
+      "description": "04:02 │ EN VIVO AHORA: The Big Bang Theory\nTras una pelea con Sheldon, Howard decide llevarlo a la sede central de la NASA, en Houston. Por otro lado, Amy intenta encontrar una chica para Raj.\n\n04:23 │ A CONTINUACIÓN: The Big Bang Theory\nSheldon se ve obligado a enfrentar una nueva realidad durante su visita a Houston. Por otro lado, la fiesta de Raj genera conflictos en el grupo\n\nCanal Warner Channel",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "WARCOL.co (m3u4u)",
       "currentProgram": "The Big Bang Theory",
-      "currentProgramDesc": "Leonard compra una mesa para el comedor y ahora Sheldon debe evaluar los cambios en su vida. Por otro lado, Bernadette se siente triste porque Wolowitz podría regresar al espacio.",
+      "currentProgramDesc": "Tras una pelea con Sheldon, Howard decide llevarlo a la sede central de la NASA, en Houston. Por otro lado, Amy intenta encontrar una chica para Raj.",
       "descriptionBase": "Canal Warner Channel"
     },
     {
@@ -155,11 +155,11 @@
       "genres": [
         "Entretenimiento"
       ],
-      "description": "03:20 │ EN VIVO AHORA: NCIS: Criminología naval\nLa tarea del equipo NCIS es proteger a un veterano de guerra de Irak que es buscado por unos terroristas.\n\n04:10 │ A CONTINUACIÓN: NCIS: Criminología naval\nUn galardonado con la Medalla de Honor de la Segunda Guerra Mundial confiesa el asesinato de su mejor amigo hace casi 60 años.\n\nCanal AXN",
+      "description": "04:10 │ EN VIVO AHORA: NCIS: Criminología naval\nUn galardonado con la Medalla de Honor de la Segunda Guerra Mundial confiesa el asesinato de su mejor amigo hace casi 60 años.\n\n05:00 │ A CONTINUACIÓN: NCIS: Criminología naval\nGibbs y su equipo investigan el inusual caso de un impopular comandante de la Armada quien, después de una exitosa cirugía a corazón abierto, aparentemente se enciende en llamas.\n\nCanal AXN",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "AXNARGH.ar (m3u4u)",
       "currentProgram": "NCIS: Criminología naval",
-      "currentProgramDesc": "La tarea del equipo NCIS es proteger a un veterano de guerra de Irak que es buscado por unos terroristas.",
+      "currentProgramDesc": "Un galardonado con la Medalla de Honor de la Segunda Guerra Mundial confiesa el asesinato de su mejor amigo hace casi 60 años.",
       "descriptionBase": "Canal AXN"
     },
     {
@@ -227,11 +227,11 @@
       "genres": [
         "Entretenimiento"
       ],
-      "description": "03:55 │ EN VIVO AHORA: Frasier\nFrasier se hace voluntario para participar en una competencia de la estación de radio llamada \"bike-a-thon\", pero él tiene que aprender primero cómo montar en bicicleta.\n\n04:15 │ A CONTINUACIÓN: Frasier\nFrasier hace planes para Navidad mientras Daphne se presenta con una sorprendente información; la nueva relación de Niles tropieza con un obstáculo.\n\nCanal Comedy Central",
+      "description": "04:15 │ EN VIVO AHORA: Frasier\nFrasier hace planes para Navidad mientras Daphne se presenta con una sorprendente información; la nueva relación de Niles tropieza con un obstáculo.\n\n04:40 │ A CONTINUACIÓN: Key and Peele\nEl regreso del Sr. Garvey. A-Aron. La novia de Jordan lo descubre viendo pornografía. Les Mis.\n\nCanal Comedy Central",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "COMCCEH.co (m3u4u)",
       "currentProgram": "Frasier",
-      "currentProgramDesc": "Frasier se hace voluntario para participar en una competencia de la estación de radio llamada \"bike-a-thon\", pero él tiene que aprender primero cómo montar en bicicleta.",
+      "currentProgramDesc": "Frasier hace planes para Navidad mientras Daphne se presenta con una sorprendente información; la nueva relación de Niles tropieza con un obstáculo.",
       "descriptionBase": "Canal Comedy Central"
     },
     {
@@ -420,16 +420,16 @@
       "name": "Telemundo Internacional",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/telemundo_int_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/telemundo_int_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/tVuvFG14yhypkP1zdFjfx3BJTCO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/srlPdxE5rmanfs5W09LLp8KU1VA.jpg",
       "posterShape": "poster",
       "genres": [
         "Entretenimiento"
       ],
-      "description": "03:20 │ EN VIVO AHORA: La Doña\nAltagracia estaba preparada para la visita de Céspedes. La Doña se siente vacía tras deshacerse del Monkey. Gabino asalta a Mónica. Braulio confirma que Lázaro Hernández es el padre de Mónica.\n\n04:15 │ A CONTINUACIÓN: Victoria\nHelena se angustia con un recuerdo del pasado y discute con Gerardo. Victoria siente nostalgia de los momentos vividos en la finca con Enrique y sus hijos. Enrique y Tatiana se alejan cada vez más.\n\nCanal Telemundo Internacional",
+      "description": "04:15 │ EN VIVO AHORA: Victoria\nHelena se angustia con un recuerdo del pasado y discute con Gerardo. Victoria siente nostalgia de los momentos vividos en la finca con Enrique y sus hijos. Enrique y Tatiana se alejan cada vez más.\n\n05:10 │ A CONTINUACIÓN: Victoria\nJerónimo planea una sorpresa para Victoria con la ayuda de Santiago. Paula intenta adaptarse a su nuevo estilo de vida. Además, Enrique enfrenta las consecuencias de sus decisiones.\n\nCanal Telemundo Internacional",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TELILF.co (m3u4u)",
-      "currentProgram": "La Doña",
-      "currentProgramDesc": "Altagracia estaba preparada para la visita de Céspedes. La Doña se siente vacía tras deshacerse del Monkey. Gabino asalta a Mónica. Braulio confirma que Lázaro Hernández es el padre de Mónica.",
+      "currentProgram": "Victoria",
+      "currentProgramDesc": "Helena se angustia con un recuerdo del pasado y discute con Gerardo. Victoria siente nostalgia de los momentos vividos en la finca con Enrique y sus hijos. Enrique y Tatiana se alejan cada vez más.",
       "descriptionBase": "Canal Telemundo Internacional"
     },
     {
@@ -492,16 +492,16 @@
       "name": "HGTV",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/hgtv_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/hgtv_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/23HvwdsAQeL0MxN9fm3d8m1NaPw.jpg",
+      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
       "posterShape": "poster",
       "genres": [
         "Entretenimiento"
       ],
-      "description": "03:26 │ EN VIVO AHORA: De mil a un millón\nDos parejas van a una nueva ciudad para un experimento social extremo con bienes raíces: empiezan con 1000 dólares, pero deben comprar una mejor propiedad y vender una casa por un millón de dólares en solo seis meses.\n\n04:15 │ A CONTINUACIÓN: Mi casa en los suburbios\nDespués de años de intentarlo, Davina convence a su madre de mudarse al valle del Hudson para estar más cerca de ella y Kristin. La presión está sobre ellas para encontrar el ajuste perfecto para mamá y hacer una renovación con toques personales.\n\nCanal HGTV",
+      "description": "04:15 │ EN VIVO AHORA: Mi casa en los suburbios\nDespués de años de intentarlo, Davina convence a su madre de mudarse al valle del Hudson para estar más cerca de ella y Kristin. La presión está sobre ellas para encontrar el ajuste perfecto para mamá y hacer una renovación con toques personales.\n\n05:00 │ A CONTINUACIÓN: Nuestro hogar en la montaña\nUna mujer y su hijo quieren adquirir una casa en las montañas del valle del río Columbia. Su prioridad es disfrutar de unas vistas hermosas y no estar alejados de Portland, Oregón, la ciudad donde la señora tiene a casi todos sus clientes.\n\nCanal HGTV",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "HGTVLAS.ar (m3u4u)",
-      "currentProgram": "De mil a un millón",
-      "currentProgramDesc": "Dos parejas van a una nueva ciudad para un experimento social extremo con bienes raíces: empiezan con 1000 dólares, pero deben comprar una mejor propiedad y vender una casa por un millón de dólares en solo seis meses.",
+      "currentProgram": "Mi casa en los suburbios",
+      "currentProgramDesc": "Después de años de intentarlo, Davina convence a su madre de mudarse al valle del Hudson para estar más cerca de ella y Kristin. La presión está sobre ellas para encontrar el ajuste perfecto para mamá y hacer una renovación con toques personales.",
       "descriptionBase": "Canal HGTV"
     },
     {
@@ -515,11 +515,11 @@
       "genres": [
         "Entretenimiento"
       ],
-      "description": "03:30 │ EN VIVO AHORA: Blue Bloods\nFrank se preocupa cuando su primer socio anuncia sus planes para publicar un libro con historias de sus primeros días en la fuerza; Jamie y Eddie evalúan su futuro.\n\n04:15 │ A CONTINUACIÓN: Blue Bloods\nEncuentran a un matón muerto arriba de su auto con un disparo en la cabeza; un policía de Nueva York solicita su nuevo número de placa, el mismo número que el hijo asesinado de Frank, Joe.\n\nCanal USA",
+      "description": "04:15 │ EN VIVO AHORA: Blue Bloods\nEncuentran a un matón muerto arriba de su auto con un disparo en la cabeza; un policía de Nueva York solicita su nuevo número de placa, el mismo número que el hijo asesinado de Frank, Joe.\n\n05:00 │ A CONTINUACIÓN: Blue Bloods\nUn respetado teniente de la policía de Nueva York recientemente retirado es acusado de disparar a asaltantes potenciales. Báez y Danny intentan detener a un traficante de drogas responsable de un asesinato del que Báez fue testigo cuando era niña.\n\nCanal USA",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "USALA.co (m3u4u)",
       "currentProgram": "Blue Bloods",
-      "currentProgramDesc": "Frank se preocupa cuando su primer socio anuncia sus planes para publicar un libro con historias de sus primeros días en la fuerza; Jamie y Eddie evalúan su futuro.",
+      "currentProgramDesc": "Encuentran a un matón muerto arriba de su auto con un disparo en la cabeza; un policía de Nueva York solicita su nuevo número de placa, el mismo número que el hijo asesinado de Frank, Joe.",
       "descriptionBase": "Canal USA"
     },
     {
@@ -551,11 +551,11 @@
       "genres": [
         "Musica"
       ],
-      "description": "03:30 │ EN VIVO AHORA: Ink Master\nChristian Buckingham y Cleen Rock One regresan para concluir un enfrentamiento; la batalla termina mientras los tres mejores artistas revelan los tatuajes de sus lienzos de 35 horas y un artista es el ganador de Ink Master\n\n04:15 │ A CONTINUACIÓN: Ink Master\nDieciocho artistas llegan listos para competir, pero ellos deben trabajar en equipos divididos por género. Las líneas de batalla se dibujan y luego se prueban en la batalla de los sexos \"Ink Master\". Al final, solo uno ganará los cien mil dólares.\n\nCanal MTV",
+      "description": "04:15 │ EN VIVO AHORA: Ink Master\nDieciocho artistas llegan listos para competir, pero ellos deben trabajar en equipos divididos por género. Las líneas de batalla se dibujan y luego se prueban en la batalla de los sexos \"Ink Master\". Al final, solo uno ganará los cien mil dólares.\n\n05:00 │ A CONTINUACIÓN: Ridiculousness\nRob y Steelo le dan la bienvenida a Madison Beer para ayudar a secar algunas lágrimas, escalar peligrosamente y salvar a algunos amigos peludos.\n\nCanal MTV",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "MTVL.ar (m3u4u)",
       "currentProgram": "Ink Master",
-      "currentProgramDesc": "Christian Buckingham y Cleen Rock One regresan para concluir un enfrentamiento; la batalla termina mientras los tres mejores artistas revelan los tatuajes de sus lienzos de 35 horas y un artista es el ganador de Ink Master",
+      "currentProgramDesc": "Dieciocho artistas llegan listos para competir, pero ellos deben trabajar en equipos divididos por género. Las líneas de batalla se dibujan y luego se prueban en la batalla de los sexos \"Ink Master\". Al final, solo uno ganará los cien mil dólares.",
       "descriptionBase": "Canal MTV"
     },
     {
@@ -582,16 +582,16 @@
       "name": "HBO Family",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/hbo-family_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/hbo-family_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/lz0mxIMGkcFGR9VVu7Ej35d3mdX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3wgbvYv6Nv6Bkbls2M8OeeLmqxm.jpg",
       "posterShape": "poster",
       "genres": [
         "Infantil"
       ],
-      "description": "02:26 │ EN VIVO AHORA: Sueño de amor\nUna joven mucama de un hotel en Manhattan, Marisa Ventura, atrae la atención de un candidato político que la confunde con una huésped, pero al descubrir su identidad todo se derrumba.\n\n04:14 │ A CONTINUACIÓN: Sintonía de amor\nEl hijo de un hombre viudo decide enviar una carta a un programa de radio, en la que solicita una esposa para su padre y una nueva madre para él.\n\nCanal HBO Family",
+      "description": "04:14 │ EN VIVO AHORA: Sintonía de amor\nEl hijo de un hombre viudo decide enviar una carta a un programa de radio, en la que solicita una esposa para su padre y una nueva madre para él.\n\n06:03 │ A CONTINUACIÓN: El hermano de Santa\nSanta Claus saca de la cárcel a Fred, su inepto hermano, y lo lleva con él al Polo Norte para fabricar juguetes, pero Fred le regresa el favor robándose la Navidad.\n\nCanal HBO Family",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "HBOFMHD.co (m3u4u)",
-      "currentProgram": "Sueño de amor",
-      "currentProgramDesc": "Una joven mucama de un hotel en Manhattan, Marisa Ventura, atrae la atención de un candidato político que la confunde con una huésped, pero al descubrir su identidad todo se derrumba.",
+      "currentProgram": "Sintonía de amor",
+      "currentProgramDesc": "El hijo de un hombre viudo decide enviar una carta a un programa de radio, en la que solicita una esposa para su padre y una nueva madre para él.",
       "descriptionBase": "Canal HBO Family"
     },
     {
@@ -605,7 +605,7 @@
       "genres": [
         "Infantil"
       ],
-      "description": "03:57 │ EN VIVO AHORA: Steven Universe\nSteven Universe está destinado a formar parte de un grupo de mágicos guardianes de la humanidad: las Gemas de Cristal.\n\n04:46 │ A CONTINUACIÓN: Steven Universe: Futuro\nTras salvar al mundo, Steven debe seguir ocupándose de los problemas ajenos. Sin embargo, pronto descubre que tendrá que ocuparse de los suyos.\n\nCanal Cartoon Network",
+      "description": "04:09 │ EN VIVO AHORA: Steven Universe\nSteven Universe está destinado a formar parte de un grupo de mágicos guardianes de la humanidad: las Gemas de Cristal.\n\n04:46 │ A CONTINUACIÓN: Steven Universe: Futuro\nTras salvar al mundo, Steven debe seguir ocupándose de los problemas ajenos. Sin embargo, pronto descubre que tendrá que ocuparse de los suyos.\n\nCanal Cartoon Network",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TOONLS.co (m3u4u)",
       "currentProgram": "Steven Universe",
@@ -618,16 +618,16 @@
       "name": "Nickelodeon",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/nickelodeon_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/nickelodeon_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/yEmGiYvCyJ32xuPZbmytTjXzF4S.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s1pIx94IaokrvqTC5p4rGuECKbW.jpg",
       "posterShape": "poster",
       "genres": [
         "Infantil"
       ],
-      "description": "03:45 │ EN VIVO AHORA: Los Thunderman: Encubiertos\nMax está molesto porque Phoebe se ha aliado en secreto con el Capitán Perfecto y decide buscar un nuevo compañero superhéroe, su mejor amigo Gideon. Las cosas se tuercen cuando Max intenta convertir a Gideon en un superhéroe mejor.\n\n04:10 │ A CONTINUACIÓN: Fuerza Danger\nLas excentricidades de diva del Capitán Man están fuera de control en el Desfile de Modas de Swellview. Con la ayuda de unos gemelos, el equipo intenta descubrir el misterio detrás de la vuelta del capitán a las pasarelas.\n\nCanal Nickelodeon",
+      "description": "04:10 │ EN VIVO AHORA: Fuerza Danger\nLas excentricidades de diva del Capitán Man están fuera de control en el Desfile de Modas de Swellview. Con la ayuda de unos gemelos, el equipo intenta descubrir el misterio detrás de la vuelta del capitán a las pasarelas.\n\n04:30 │ A CONTINUACIÓN: Henry Danger\nRay y Henry activan, por error, una bomba atómica que va a destruir la ciudad. Los héroes deciden que la única solución posible es transportar el artefacto hasta el desierto antes de que detone.\n\nCanal Nickelodeon",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "NKLACHD.ar (m3u4u)",
-      "currentProgram": "Los Thunderman: Encubiertos",
-      "currentProgramDesc": "Max está molesto porque Phoebe se ha aliado en secreto con el Capitán Perfecto y decide buscar un nuevo compañero superhéroe, su mejor amigo Gideon. Las cosas se tuercen cuando Max intenta convertir a Gideon en un superhéroe mejor.",
+      "currentProgram": "Fuerza Danger",
+      "currentProgramDesc": "Las excentricidades de diva del Capitán Man están fuera de control en el Desfile de Modas de Swellview. Con la ayuda de unos gemelos, el equipo intenta descubrir el misterio detrás de la vuelta del capitán a las pasarelas.",
       "descriptionBase": "Canal Nickelodeon"
     },
     {
@@ -636,16 +636,16 @@
       "name": "Nick Jr",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/nick-jr_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/nick-jr_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/rV6Dfl4zf57namY63053o9ccoEg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ofNbWXNtRrPB1oe7w7ugSCKJyua.jpg",
       "posterShape": "poster",
       "genres": [
         "Infantil"
       ],
-      "description": "03:50 │ EN VIVO AHORA: Deer Squad\nLos sobrinos del Sr. Steel deciden emprender la búsqueda del tesoro al final del arcoíris. La profesora Scratch, cansada de que el Sr. Steel le exija demasiados inventos y nunca quede contento con ellos, decide renunciar.\n\n04:10 │ A CONTINUACIÓN: Pistas de Blue y tú\nJosh y Blue organizan una fiesta de Halloween donde todos sus amigos están disfrazados. Blue está disfrazado de un unicornio, Magenta es un ratón, pero nadie sabe quién es el fantasma.\n\nCanal Nick Jr",
+      "description": "04:10 │ EN VIVO AHORA: Pistas de Blue y tú\nJosh y Blue organizan una fiesta de Halloween donde todos sus amigos están disfrazados. Blue está disfrazado de un unicornio, Magenta es un ratón, pero nadie sabe quién es el fantasma.\n\n04:35 │ A CONTINUACIÓN: Manual HexVet sobre Criaturas Mágicas\nEl Dr. Talon casi comete un error enorme.\n\nCanal Nick Jr",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "NICKJMH.ar (m3u4u)",
-      "currentProgram": "Deer Squad",
-      "currentProgramDesc": "Los sobrinos del Sr. Steel deciden emprender la búsqueda del tesoro al final del arcoíris. La profesora Scratch, cansada de que el Sr. Steel le exija demasiados inventos y nunca quede contento con ellos, decide renunciar.",
+      "currentProgram": "Pistas de Blue y tú",
+      "currentProgramDesc": "Josh y Blue organizan una fiesta de Halloween donde todos sus amigos están disfrazados. Blue está disfrazado de un unicornio, Magenta es un ratón, pero nadie sabe quién es el fantasma.",
       "descriptionBase": "Canal Nick Jr"
     },
     {
@@ -672,16 +672,16 @@
       "name": "Disney Jr",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/disney-jr_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/disney-jr_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/uLDHCg5pxc9gniPmJXLYc5Ee5Ka.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4Hpw6RzaIjEotwc7vLv3cgZ9GST.jpg",
       "posterShape": "poster",
       "genres": [
         "Infantil"
       ],
-      "description": "03:45 │ EN VIVO AHORA: Disney Junior Ariel\nJewels trae consigo la diversión. Lucía le regala un nuevo chal a su abuelita.\n\n04:08 │ A CONTINUACIÓN: La guardia del león\nTras perder el control de su rugido y dañar accidentalmente el hábitat del macaco japonés, Kion debe aprender a convivir con su nueva situación.\n\nCanal Disney Jr",
+      "description": "04:08 │ EN VIVO AHORA: La guardia del león\nTras perder el control de su rugido y dañar accidentalmente el hábitat del macaco japonés, Kion debe aprender a convivir con su nueva situación.\n\n04:31 │ A CONTINUACIÓN: Fancy Nancy Clancy\nCuando el pez dorado de la familia muere, Nancy debe enfrentar sus sentimientos de pérdida; cuando Nancy espía a sus padres, cree que están planeando regalar al perro de la familia.\n\nCanal Disney Jr",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "DISNJS.co (m3u4u)",
-      "currentProgram": "Disney Junior Ariel",
-      "currentProgramDesc": "Jewels trae consigo la diversión. Lucía le regala un nuevo chal a su abuelita.",
+      "currentProgram": "La guardia del león",
+      "currentProgramDesc": "Tras perder el control de su rugido y dañar accidentalmente el hábitat del macaco japonés, Kion debe aprender a convivir con su nueva situación.",
       "descriptionBase": "Canal Disney Jr"
     },
     {
@@ -690,16 +690,16 @@
       "name": "Discovery Kids",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/discovery-kids_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/discovery-kids_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/ftVJ96Qe6l821VsIti4xqzBL71Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9MGENou2YmwCUA50ioHBSg8D85V.jpg",
       "posterShape": "poster",
       "genres": [
         "Infantil"
       ],
-      "description": "03:53 │ EN VIVO AHORA: Underdogs United\nGigi entrega objetos personales de los Underdogs United a cambio de una cena en el Café Planeta Deportes. Cuando el equipo descubre el trato que hizo Gigi, se desesperan por recuperar lo perdido.\n\n04:04 │ A CONTINUACIÓN: Mini Beat Power Rockers\nLos Power Rockers viajan al pasado. Es Año Nuevo y los Power Rockers tienen sus valijas preparadas. Dolores encuentra una manera para que los Power Rockers se duerman. Fuz tiene un sueño. Los Power Rockers visitan la casa de Myo.\n\nCanal Discovery Kids",
+      "description": "04:04 │ EN VIVO AHORA: Mini Beat Power Rockers\nLos Power Rockers viajan al pasado. Es Año Nuevo y los Power Rockers tienen sus valijas preparadas. Dolores encuentra una manera para que los Power Rockers se duerman. Fuz tiene un sueño. Los Power Rockers visitan la casa de Myo.\n\n04:30 │ A CONTINUACIÓN: Mini Beat Power Rockers\nUna alarma se activa en la Guardería Arcoíris. Fuz es invitado a asistir a la mejor academia musical. Es un día de mucho calor en la Guardería Arcoíris. Los Power Rockers intentan escribir una nueva canción. Dolores no puede ver su show preferido.\n\nCanal Discovery Kids",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "DKNL.co (m3u4u)",
-      "currentProgram": "Underdogs United",
-      "currentProgramDesc": "Gigi entrega objetos personales de los Underdogs United a cambio de una cena en el Café Planeta Deportes. Cuando el equipo descubre el trato que hizo Gigi, se desesperan por recuperar lo perdido.",
+      "currentProgram": "Mini Beat Power Rockers",
+      "currentProgramDesc": "Los Power Rockers viajan al pasado. Es Año Nuevo y los Power Rockers tienen sus valijas preparadas. Dolores encuentra una manera para que los Power Rockers se duerman. Fuz tiene un sueño. Los Power Rockers visitan la casa de Myo.",
       "descriptionBase": "Canal Discovery Kids"
     },
     {
@@ -731,11 +731,11 @@
       "genres": [
         "Infantil"
       ],
-      "description": "03:35 │ EN VIVO AHORA: Kung Fu Panda: The Paws of Destiny\nPo y los niños se detienen a pasar la noche en una posada, se encuentran con una pandilla que quiere pelear contra Po y terminan por un camino para descubrir el malvado plan de Jindiao.\n\n04:05 │ A CONTINUACIÓN: Kung Fu Panda: The Paws of Destiny\nLos niños deben abandonar a Po para escapar al bosque para luchar contra Jindiao.\n\nCanal Dreamworks",
+      "description": "04:05 │ EN VIVO AHORA: Kung Fu Panda: The Paws of Destiny\nLos niños deben abandonar a Po para escapar al bosque para luchar contra Jindiao.\n\n04:30 │ A CONTINUACIÓN: Kung Fu Panda: The Paws of Destiny\nCon la ayuda de la abuela Panda y el Sr. Ping, los niños intentan localizar a Po y reclutar a un aliado poco probable en el camino.\n\nCanal Dreamworks",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "DREAMWS.co (m3u4u)",
       "currentProgram": "Kung Fu Panda: The Paws of Destiny",
-      "currentProgramDesc": "Po y los niños se detienen a pasar la noche en una posada, se encuentran con una pandilla que quiere pelear contra Po y terminan por un camino para descubrir el malvado plan de Jindiao.",
+      "currentProgramDesc": "Los niños deben abandonar a Po para escapar al bosque para luchar contra Jindiao.",
       "descriptionBase": "Canal Dreamworks"
     },
     {
@@ -744,16 +744,16 @@
       "name": "Adult Swim",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/as_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/as_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/4drV6iluttgjZmU1Q0xDqjrBQ1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qjHTkQ3QUlw6sxkIhugqNYsRJnR.jpg",
       "posterShape": "poster",
       "genres": [
         "Infantil"
       ],
-      "description": "03:49 │ EN VIVO AHORA: Common Side Effects\nMarshall descubre lo que estaba haciendo Hildy, pero los obstáculos continúan. Copano y Harrington descubren el paradero de Marshall.\n\n04:11 │ A CONTINUACIÓN: Smiling Friends\nLos amigos por fin pueden relajarse en una preciosa ciudad costera brasileña, Pim trabaja en su novela, Charlie se pone al día con un montón de series en su disco duro portátil y Allan y Glep disfrutan de un merecido descanso en la playa.\n\nCanal Adult Swim",
+      "description": "04:11 │ EN VIVO AHORA: Smiling Friends\nLos amigos por fin pueden relajarse en una preciosa ciudad costera brasileña, Pim trabaja en su novela, Charlie se pone al día con un montón de series en su disco duro portátil y Allan y Glep disfrutan de un merecido descanso en la playa.\n\n04:25 │ A CONTINUACIÓN: Smiling Friends\nLa clásica pandilla ayuda a un perdedor asqueroso y vil que encuentra en la calle. Sin embargo, Allan lo rocía con la manguera.\n\nCanal Adult Swim",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "ADSMX.mx (m3u4u)",
-      "currentProgram": "Common Side Effects",
-      "currentProgramDesc": "Marshall descubre lo que estaba haciendo Hildy, pero los obstáculos continúan. Copano y Harrington descubren el paradero de Marshall.",
+      "currentProgram": "Smiling Friends",
+      "currentProgramDesc": "Los amigos por fin pueden relajarse en una preciosa ciudad costera brasileña, Pim trabaja en su novela, Charlie se pone al día con un montón de series en su disco duro portátil y Allan y Glep disfrutan de un merecido descanso en la playa.",
       "descriptionBase": "Canal Adult Swim"
     },
     {
@@ -870,16 +870,16 @@
       "name": "Cinemax",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/cinemax-sur_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/cinemax-sur_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/jvnKem7L2SI61jRFxmc2C9Hxlzy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xMjAkXpCb55FTAV7By31p3TQMxb.jpg",
       "posterShape": "poster",
       "genres": [
         "Cine"
       ],
-      "description": "02:15 │ EN VIVO AHORA: Halloween\nEl despiadado Michael Myers escapa del autobús que lo traslada de regreso a Haddonfield, Illinois, para asesinar a Laurie Strode, quien por cuatro décadas ha sufrido la locura de este enmascarado.\n\n04:02 │ A CONTINUACIÓN: El títere\nDespués de que su esposa tiene un triste final, Jamie Ashen regresa a su espantosa ciudad natal de Ravens Fair para resolver el misterio que rodea su muerte. Una vez ahí, él descubre la leyenda de Mary Shaw, una ventrílocua asesinada cuya extraña presencia aún flota por la ciudad. Mientras busca respuestas desesperadamente, Jamie descubre el hechizo que le costó la vida a su esposa y amenaza la suya propia.\n\nCanal Cinemax",
+      "description": "04:02 │ EN VIVO AHORA: El títere\nDespués de que su esposa tiene un triste final, Jamie Ashen regresa a su espantosa ciudad natal de Ravens Fair para resolver el misterio que rodea su muerte. Una vez ahí, él descubre la leyenda de Mary Shaw, una ventrílocua asesinada cuya extraña presencia aún flota por la ciudad. Mientras busca respuestas desesperadamente, Jamie descubre el hechizo que le costó la vida a su esposa y amenaza la suya propia.\n\n05:33 │ A CONTINUACIÓN: Noche sin paz\nUn grupo de mercenarios de élite irrumpe en la casa de una familia rica en la noche de Navidad. Lo que no esperaban encontrar era al enemigo más improbable, sin embargo violento, posible: Santa Claus.\n\nCanal Cinemax",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "CINELWH.mx (m3u4u)",
-      "currentProgram": "Halloween",
-      "currentProgramDesc": "El despiadado Michael Myers escapa del autobús que lo traslada de regreso a Haddonfield, Illinois, para asesinar a Laurie Strode, quien por cuatro décadas ha sufrido la locura de este enmascarado.",
+      "currentProgram": "El títere",
+      "currentProgramDesc": "Después de que su esposa tiene un triste final, Jamie Ashen regresa a su espantosa ciudad natal de Ravens Fair para resolver el misterio que rodea su muerte. Una vez ahí, él descubre la leyenda de Mary Shaw, una ventrílocua asesinada cuya extraña presencia aún flota por la ciudad. Mientras busca respuestas desesperadamente, Jamie descubre el hechizo que le costó la vida a su esposa y amenaza la suya propia.",
       "descriptionBase": "Canal Cinemax"
     },
     {
@@ -1086,16 +1086,16 @@
       "name": "HBO Family",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/hbo-family_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/hbo-family_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/lz0mxIMGkcFGR9VVu7Ej35d3mdX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3wgbvYv6Nv6Bkbls2M8OeeLmqxm.jpg",
       "posterShape": "poster",
       "genres": [
         "Infantil"
       ],
-      "description": "02:26 │ EN VIVO AHORA: Sueño de amor\nUna joven mucama de un hotel en Manhattan, Marisa Ventura, atrae la atención de un candidato político que la confunde con una huésped, pero al descubrir su identidad todo se derrumba.\n\n04:14 │ A CONTINUACIÓN: Sintonía de amor\nEl hijo de un hombre viudo decide enviar una carta a un programa de radio, en la que solicita una esposa para su padre y una nueva madre para él.\n\nCanal HBO Family",
+      "description": "04:14 │ EN VIVO AHORA: Sintonía de amor\nEl hijo de un hombre viudo decide enviar una carta a un programa de radio, en la que solicita una esposa para su padre y una nueva madre para él.\n\n06:03 │ A CONTINUACIÓN: El hermano de Santa\nSanta Claus saca de la cárcel a Fred, su inepto hermano, y lo lleva con él al Polo Norte para fabricar juguetes, pero Fred le regresa el favor robándose la Navidad.\n\nCanal HBO Family",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "HBOFMHD.co (m3u4u)",
-      "currentProgram": "Sueño de amor",
-      "currentProgramDesc": "Una joven mucama de un hotel en Manhattan, Marisa Ventura, atrae la atención de un candidato político que la confunde con una huésped, pero al descubrir su identidad todo se derrumba.",
+      "currentProgram": "Sintonía de amor",
+      "currentProgramDesc": "El hijo de un hombre viudo decide enviar una carta a un programa de radio, en la que solicita una esposa para su padre y una nueva madre para él.",
       "descriptionBase": "Canal HBO Family"
     },
     {
@@ -1199,11 +1199,11 @@
       "genres": [
         "Premium"
       ],
-      "description": "03:35 │ EN VIVO AHORA: FBI\nMaggie regresa y ayuda al equipo a investigar dos homicidios: el de un estudiante y el de un joven con posibles vínculos con criminales. Una revelación de Maggie provoca que OA sospeche que ha vuelto demasiado rápido al trabajo.\n\n04:15 │ A CONTINUACIÓN: FBI\nUn atraco mortal a un camión arma a los asesinos con suficiente nitrato de amonio para construir una bomba superdestructiva. El equipo descubre un vínculo con un grupo terrorista en el que Maggie está trabajando para infiltrarse.\n\nCanal Universal Premiere Oeste",
+      "description": "04:15 │ EN VIVO AHORA: FBI\nUn atraco mortal a un camión arma a los asesinos con suficiente nitrato de amonio para construir una bomba superdestructiva. El equipo descubre un vínculo con un grupo terrorista en el que Maggie está trabajando para infiltrarse.\n\n05:00 │ A CONTINUACIÓN: Apolo bajo fuego\nZara y Vincent se enteran de que Sebastián, el socio de Yuri, ha contagiado a Valeria en un estadio lleno de gente, así que saben que solo tienen una hora para llegar hasta ella antes de que se vuelva contagiosa. Con tantas vidas en juego, ¿lograrán detener el plan de Yuri antes de que sea demasiado tarde?\n\nCanal Universal Premiere Oeste",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "UNIPRM.mx (m3u4u)",
       "currentProgram": "FBI",
-      "currentProgramDesc": "Maggie regresa y ayuda al equipo a investigar dos homicidios: el de un estudiante y el de un joven con posibles vínculos con criminales. Una revelación de Maggie provoca que OA sospeche que ha vuelto demasiado rápido al trabajo.",
+      "currentProgramDesc": "Un atraco mortal a un camión arma a los asesinos con suficiente nitrato de amonio para construir una bomba superdestructiva. El equipo descubre un vínculo con un grupo terrorista en el que Maggie está trabajando para infiltrarse.",
       "descriptionBase": "Canal Universal Premiere Oeste"
     },
     {
@@ -1212,16 +1212,16 @@
       "name": "Universal Cinema",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/universal-cin_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/universal-cin_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/4kCDWJhceLHwPbRWd9uTR8bJpLz.jpg",
+      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
       "posterShape": "poster",
       "genres": [
         "Premium"
       ],
-      "description": "01:55 │ EN VIVO AHORA: Blancanieves y el cazador\nUn cazador es enviado por una reina malvada a que capture a una princesa fugitiva, pero el hombre se convierte en su protector y la ayuda en su búsqueda para recuperar el control del reino.\n\n04:05 │ A CONTINUACIÓN: Hollywood on Set\nSerie de películas que muestra lo que ocurre detrás de escena en los últimos estrenos, entre los que se incluyen \"La Gran Muralla\", \"LEGO Batman Película\" y \"¡Huye!\".\n\nCanal Universal Cinema",
+      "description": "04:05 │ EN VIVO AHORA: Hollywood on Set\nSerie de películas que muestra lo que ocurre detrás de escena en los últimos estrenos, entre los que se incluyen \"La Gran Muralla\", \"LEGO Batman Película\" y \"¡Huye!\".\n\n04:30 │ A CONTINUACIÓN: Hollywood on Set\nDescubra el mundo apasionado y desconocido del rodaje y todos los secretos que no se muestran en la televisión.\n\nCanal Universal Cinema",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "UNICI.co (m3u4u)",
-      "currentProgram": "Blancanieves y el cazador",
-      "currentProgramDesc": "Un cazador es enviado por una reina malvada a que capture a una princesa fugitiva, pero el hombre se convierte en su protector y la ayuda en su búsqueda para recuperar el control del reino.",
+      "currentProgram": "Hollywood on Set",
+      "currentProgramDesc": "Serie de películas que muestra lo que ocurre detrás de escena en los últimos estrenos, entre los que se incluyen \"La Gran Muralla\", \"LEGO Batman Película\" y \"¡Huye!\".",
       "descriptionBase": "Canal Universal Cinema"
     },
     {
@@ -1703,11 +1703,11 @@
       "genres": [
         "Mundo"
       ],
-      "description": "03:25 │ EN VIVO AHORA: Nazi Diabólico\nEl partido nazi fue muy heterogéneo en sus bases, con miembros de toda condición intelectual y económica engrosando sus filas. Este programa analiza la esencia humana que dio soporte al nazismo.\n\n04:15 │ A CONTINUACIÓN: Soldados Nisei de la 2da Guerra Mundial\nLa historia no reconocida de los soldados estadounidenses de ascendencia japonesa que lucharon en la Segunda Guerra Mundial, los hijos de inmigrantes japoneses que se ofrecieron como voluntarios por miles después del ataque a Pearl Harbor.\n\nCanal H2",
+      "description": "04:15 │ EN VIVO AHORA: Soldados Nisei de la 2da Guerra Mundial\nLa historia no reconocida de los soldados estadounidenses de ascendencia japonesa que lucharon en la Segunda Guerra Mundial, los hijos de inmigrantes japoneses que se ofrecieron como voluntarios por miles después del ataque a Pearl Harbor.\n\n05:05 │ A CONTINUACIÓN: Cazadores de dictadores\nMucho antes de la declaración de guerra, el mundo deseaba la muerte del Führer. En Alemania, compañeros políticos expresan su disconformidad tras la horrible Noche de los Cuchillos Largos, entre ellos, un plan empieza a tomar forma.\n\nCanal H2",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "H2LAT.ar (m3u4u)",
-      "currentProgram": "Nazi Diabólico",
-      "currentProgramDesc": "El partido nazi fue muy heterogéneo en sus bases, con miembros de toda condición intelectual y económica engrosando sus filas. Este programa analiza la esencia humana que dio soporte al nazismo.",
+      "currentProgram": "Soldados Nisei de la 2da Guerra Mundial",
+      "currentProgramDesc": "La historia no reconocida de los soldados estadounidenses de ascendencia japonesa que lucharon en la Segunda Guerra Mundial, los hijos de inmigrantes japoneses que se ofrecieron como voluntarios por miles después del ataque a Pearl Harbor.",
       "descriptionBase": "Canal H2"
     },
     {
