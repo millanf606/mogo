@@ -42,16 +42,16 @@
       "name": "VTV",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/vtv_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/vtv_logo.png",
-      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
+      "background": "https://image.tmdb.org/t/p/w1280/r5RoeEWuslP6svlZsHsCKo7TZs7.jpg",
       "posterShape": "poster",
       "genres": [
         "Nacional"
       ],
-      "description": "05:30 │ EN VIVO AHORA: Compacto informativo\nInterés general\n\n06:05 │ A CONTINUACIÓN: Entrevista\nEntrevista\n\nCanal VTV",
+      "description": "06:05 │ EN VIVO AHORA: Entrevista\nEntrevista\n\n08:00 │ A CONTINUACIÓN: Noticiero\nNoticiero\n\nCanal VTV",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "VTV.ve (src09)",
-      "currentProgram": "Compacto informativo",
-      "currentProgramDesc": "Interés general",
+      "currentProgram": "Entrevista",
+      "currentProgramDesc": "Entrevista",
       "descriptionBase": "Canal VTV"
     },
     {
@@ -78,16 +78,16 @@
       "name": "Warner Channel Oeste",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/warner_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/warner_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/5NrSIzfcBOFI9HRGV4nRYgMGhDU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5I29GG4Cmp9IWcbSmLgaYGRoLSn.jpg",
       "posterShape": "poster",
       "genres": [
         "Entretenimiento"
       ],
-      "description": "05:31 │ EN VIVO AHORA: Cobra Kai\nTras enterarse de que el torneo de karate será cancelado, los tres senseis asisten a una reunión del ayuntamiento para, juntos, lograr que la decisión sea revocada.\n\n06:01 │ A CONTINUACIÓN: Miracle Workers\nSid y Freya intentan mejorar su vida sexual a través de tomar terapia de pareja. Morris asiste a su reunión de preparatoria.\n\nCanal Warner Channel Oeste",
+      "description": "06:01 │ EN VIVO AHORA: Miracle Workers\nSid y Freya intentan mejorar su vida sexual a través de tomar terapia de pareja. Morris asiste a su reunión de preparatoria.\n\n06:20 │ A CONTINUACIÓN: TNT Buzz\nPrograma de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.\n\nCanal Warner Channel Oeste",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "WOLEARH.ar (m3u4u)",
-      "currentProgram": "Cobra Kai",
-      "currentProgramDesc": "Tras enterarse de que el torneo de karate será cancelado, los tres senseis asisten a una reunión del ayuntamiento para, juntos, lograr que la decisión sea revocada.",
+      "currentProgram": "Miracle Workers",
+      "currentProgramDesc": "Sid y Freya intentan mejorar su vida sexual a través de tomar terapia de pareja. Morris asiste a su reunión de preparatoria.",
       "descriptionBase": "Canal Warner Channel Oeste"
     },
     {
@@ -222,16 +222,16 @@
       "name": "Comedy Central",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/comedy-central_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/comedy-central_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/mm7p3l1XkMAp4u5T8z7r8McGjkJ.jpg",
+      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
       "posterShape": "poster",
       "genres": [
         "Entretenimiento"
       ],
-      "description": "05:45 │ EN VIVO AHORA: Broad City\nIlana y Abbi se despiden.\n\n06:10 │ A CONTINUACIÓN: Lo más ridículo\nUn programa que recopila videos virales en los que la especie humana demuestra hasta dónde es capaz de llegar para alcanzar lo absurdo.\n\nCanal Comedy Central",
+      "description": "06:10 │ EN VIVO AHORA: Lo más ridículo\nUn programa que recopila videos virales en los que la especie humana demuestra hasta dónde es capaz de llegar para alcanzar lo absurdo.\n\n07:20 │ A CONTINUACIÓN: Beavis y Butt-Head\nBeavis decide que finalmente ha tenido suficiente y contrata a un asesino a sueldo para matar a Butt-Head. Beavis y Butt-Head intentan enviarse por correo a las vacaciones de primavera\n\nCanal Comedy Central",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "COMCCEH.co (m3u4u)",
-      "currentProgram": "Broad City",
-      "currentProgramDesc": "Ilana y Abbi se despiden.",
+      "currentProgram": "Lo más ridículo",
+      "currentProgramDesc": "Un programa que recopila videos virales en los que la especie humana demuestra hasta dónde es capaz de llegar para alcanzar lo absurdo.",
       "descriptionBase": "Canal Comedy Central"
     },
     {
@@ -263,11 +263,11 @@
       "genres": [
         "Entretenimiento"
       ],
-      "description": "05:30 │ EN VIVO AHORA: Chicago Fire\nKidd y el equipo se embarcan en una misión para ayudar a Severide mientras trata de asumir la muerte de su padre Benny. Brett sospecha que un conductor adolescente está escondiendo algo sobre un accidente de tráfico.\n\n06:15 │ A CONTINUACIÓN: Chicago Fire\nSeveride se encuentra en riesgo cuando su unidad combate un incendio peligroso. Casey ayuda nuevamente a Naomi, una reportera de investigación. Herrmann, Mouch, Otis y Cruz buscan un tentador recuerdo del pasado de Boden.\n\nCanal Universal TV",
+      "description": "06:15 │ EN VIVO AHORA: Chicago Fire\nSeveride se encuentra en riesgo cuando su unidad combate un incendio peligroso. Casey ayuda nuevamente a Naomi, una reportera de investigación. Herrmann, Mouch, Otis y Cruz buscan un tentador recuerdo del pasado de Boden.\n\n07:00 │ A CONTINUACIÓN: Chicago Fire\nLa estación 51 lidia con un accidente en la carretera que afecta a alguien cercano a ellos. Foster se encuentra con alguien de su pasado. Casey y Naomi están más unidos. La relación entre Severide y Kidd se pone a prueba.\n\nCanal Universal TV",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "UNTVCOH.co (m3u4u)",
       "currentProgram": "Chicago Fire",
-      "currentProgramDesc": "Kidd y el equipo se embarcan en una misión para ayudar a Severide mientras trata de asumir la muerte de su padre Benny. Brett sospecha que un conductor adolescente está escondiendo algo sobre un accidente de tráfico.",
+      "currentProgramDesc": "Severide se encuentra en riesgo cuando su unidad combate un incendio peligroso. Casey ayuda nuevamente a Naomi, una reportera de investigación. Herrmann, Mouch, Otis y Cruz buscan un tentador recuerdo del pasado de Boden.",
       "descriptionBase": "Canal Universal TV"
     },
     {
@@ -317,11 +317,11 @@
       "genres": [
         "Entretenimiento"
       ],
-      "description": "05:01 │ EN VIVO AHORA: Secretos del pantano\nCerca de Asheville, Carolina del Norte, una joven madre es apuñalada cuatro veces en el pecho y dejada por muerta en el río French Broad, pero ella sobrevive el tiempo suficiente para buscar ayuda y dejar una pista críptica para los detectives.\n\n06:12 │ A CONTINUACIÓN: Secretos del pantano\nEncuentran el cadáver de una mujer que había desaparecido tras una discusión en casa. El cuerpo se halla en la orilla del río Hudson a su paso por Albany, capital del estado de Nueva York.\n\nCanal Investigation Discovery",
+      "description": "06:12 │ EN VIVO AHORA: Secretos del pantano\nEncuentran el cadáver de una mujer que había desaparecido tras una discusión en casa. El cuerpo se halla en la orilla del río Hudson a su paso por Albany, capital del estado de Nueva York.\n\n07:00 │ A CONTINUACIÓN: Letalmente rubia\nEn 2015, en Richardson, Texas, el exjugador de fútbol americano Daeveion Mangum sueña con convertirse en rapero. Pero al recurrir al cine para adultos para ganar dinero, emprende un camino que terminará en tragedia.\n\nCanal Investigation Discovery",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "ID.-.Investigation.Discovery.co (src05)",
       "currentProgram": "Secretos del pantano",
-      "currentProgramDesc": "Cerca de Asheville, Carolina del Norte, una joven madre es apuñalada cuatro veces en el pecho y dejada por muerta en el río French Broad, pero ella sobrevive el tiempo suficiente para buscar ayuda y dejar una pista críptica para los detectives.",
+      "currentProgramDesc": "Encuentran el cadáver de una mujer que había desaparecido tras una discusión en casa. El cuerpo se halla en la orilla del río Hudson a su paso por Albany, capital del estado de Nueva York.",
       "descriptionBase": "Canal Investigation Discovery"
     },
     {
@@ -420,16 +420,16 @@
       "name": "Telemundo Internacional",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/telemundo_int_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/telemundo_int_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/srlPdxE5rmanfs5W09LLp8KU1VA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q5pHoCGndSOcedKDY5nSDIrtBBH.jpg",
       "posterShape": "poster",
       "genres": [
         "Entretenimiento"
       ],
-      "description": "05:10 │ EN VIVO AHORA: Victoria\nEnrique avanza con su plan para separar a Victoria de Jerónimo. Además, Paula le pide consejos amorosos a su madre para superar los roces de la convivencia.\n\n06:05 │ A CONTINUACIÓN: Caso cerrado\nVictoria quiere el divorcio y que desalojen a su esposo y a su hermana de la casa. Alexander chocó con su taxi contra un camión y debe pagar porque su clienta, Carla, se comportaba de manera inapropiada en el auto.\n\nCanal Telemundo Internacional",
+      "description": "06:05 │ EN VIVO AHORA: Caso cerrado\nVictoria quiere el divorcio y que desalojen a su esposo y a su hermana de la casa. Alexander chocó con su taxi contra un camión y debe pagar porque su clienta, Carla, se comportaba de manera inapropiada en el auto.\n\n07:00 │ A CONTINUACIÓN: 100 días para enamorarnos\nLa venta de las acciones de Constanza es casi un hecho y necesita la firma de su socio, Plutarco. Pasar del plano empresarial a lo sentimental, no tiene límites, el despacho arde en llamas.\n\nCanal Telemundo Internacional",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TELILF.co (m3u4u)",
-      "currentProgram": "Victoria",
-      "currentProgramDesc": "Enrique avanza con su plan para separar a Victoria de Jerónimo. Además, Paula le pide consejos amorosos a su madre para superar los roces de la convivencia.",
+      "currentProgram": "Caso cerrado",
+      "currentProgramDesc": "Victoria quiere el divorcio y que desalojen a su esposo y a su hermana de la casa. Alexander chocó con su taxi contra un camión y debe pagar porque su clienta, Carla, se comportaba de manera inapropiada en el auto.",
       "descriptionBase": "Canal Telemundo Internacional"
     },
     {
@@ -479,11 +479,11 @@
       "genres": [
         "Entretenimiento"
       ],
-      "description": "05:21 │ EN VIVO AHORA: Chopped: eliminado, edición postres\nEn este desafío de chocolate, cuatro pasteleros deben hacer realidad los sueños de cualquier amante del chocolate.\n\n06:04 │ A CONTINUACIÓN: El mejor pastelero\nLos siete pasteleros restantes preparan islas flotantes. Deben crear una Bomba Alaska en llamas con mango. Los jueces son Valerie Gordon, Jason Smith y Marcela Valladolid.\n\nCanal Food Network",
+      "description": "06:04 │ EN VIVO AHORA: El mejor pastelero\nLos siete pasteleros restantes preparan islas flotantes. Deben crear una Bomba Alaska en llamas con mango. Los jueces son Valerie Gordon, Jason Smith y Marcela Valladolid.\n\n06:48 │ A CONTINUACIÓN: Comidas exóticas con Andrew Zimmern\nAndrew sigue las huellas de Lewis y Clark mientras degusta la gastronomía de la costa noroeste del océano Pacífico. Una aventura culinaria repleta de delicias marinas.\n\nCanal Food Network",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "FOODLAH.ar (m3u4u)",
-      "currentProgram": "Chopped: eliminado, edición postres",
-      "currentProgramDesc": "En este desafío de chocolate, cuatro pasteleros deben hacer realidad los sueños de cualquier amante del chocolate.",
+      "currentProgram": "El mejor pastelero",
+      "currentProgramDesc": "Los siete pasteleros restantes preparan islas flotantes. Deben crear una Bomba Alaska en llamas con mango. Los jueces son Valerie Gordon, Jason Smith y Marcela Valladolid.",
       "descriptionBase": "Canal Food Network"
     },
     {
@@ -497,11 +497,11 @@
       "genres": [
         "Entretenimiento"
       ],
-      "description": "05:44 │ EN VIVO AHORA: Carpas hawaianas\nUna joven pareja diseña una yurta, una tienda de campaña, de estructura modular. Se esfuerzan porque cada pieza tenga un toque único.\n\n06:04 │ A CONTINUACIÓN: Nuestro hogar frente al lago: renovación\nUna familia de cinco miembros de Nueva Jersey busca una escapada a orillas de un lago en las montañas Pocono de Pensilvania. Quieren una propiedad en la que puedan poner su sello personal.\n\nCanal HGTV",
+      "description": "06:04 │ EN VIVO AHORA: Nuestro hogar frente al lago: renovación\nUna familia de cinco miembros de Nueva Jersey busca una escapada a orillas de un lago en las montañas Pocono de Pensilvania. Quieren una propiedad en la que puedan poner su sello personal.\n\n06:49 │ A CONTINUACIÓN: La búsqueda del diseñador estrella\nLos diseñadores deben crear un salón de fiestas que rinda un homenaje a las épocas de Hollywood.\n\nCanal HGTV",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "HGTVLAS.ar (m3u4u)",
-      "currentProgram": "Carpas hawaianas",
-      "currentProgramDesc": "Una joven pareja diseña una yurta, una tienda de campaña, de estructura modular. Se esfuerzan porque cada pieza tenga un toque único.",
+      "currentProgram": "Nuestro hogar frente al lago: renovación",
+      "currentProgramDesc": "Una familia de cinco miembros de Nueva Jersey busca una escapada a orillas de un lago en las montañas Pocono de Pensilvania. Quieren una propiedad en la que puedan poner su sello personal.",
       "descriptionBase": "Canal HGTV"
     },
     {
@@ -551,7 +551,7 @@
       "genres": [
         "Musica"
       ],
-      "description": "05:50 │ EN VIVO AHORA: Date Me Right Now\nEs una serie de citas en la que los participantes buscan el amor en las calles del Reino Unido en lugar de usar aplicaciones de citas.\n\n06:30 │ A CONTINUACIÓN: Ex on the Beach UK\nLa Tableta del Terror conmociona a la villa al exponer una cita secreta, el romance está en el aire para Grant y comienza la batalla por Nads.\n\nCanal MTV",
+      "description": "06:15 │ EN VIVO AHORA: Date Me Right Now\nEs una serie de citas en la que los participantes buscan el amor en las calles del Reino Unido en lugar de usar aplicaciones de citas.\n\n06:30 │ A CONTINUACIÓN: Ex on the Beach UK\nLa Tableta del Terror conmociona a la villa al exponer una cita secreta, el romance está en el aire para Grant y comienza la batalla por Nads.\n\nCanal MTV",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "MTVL.ar (m3u4u)",
       "currentProgram": "Date Me Right Now",
@@ -605,11 +605,11 @@
       "genres": [
         "Infantil"
       ],
-      "description": "06:00 │ EN VIVO AHORA: Los jóvenes titanes en acción\nRobin todavía lamenta no haber podido encontrar un huevo de Pascua cuando era un niño, así que los Titanes se dirigen a Gotham para resolver el misterio.\n\n06:11 │ A CONTINUACIÓN: Los jóvenes titanes en acción\nLos Titanes se unen a Robin mientras viaja para entregar un regalo de cumpleaños a Batman, pero se desvían varias veces en el camino.\n\nCanal Cartoon Network",
+      "description": "06:11 │ EN VIVO AHORA: Los jóvenes titanes en acción\nLos Titanes se unen a Robin mientras viaja para entregar un regalo de cumpleaños a Batman, pero se desvían varias veces en el camino.\n\n06:24 │ A CONTINUACIÓN: Los jóvenes titanes en acción\nEsta continuación de la popular serie presenta a Robin, Starfire, Raven, Beast Boy y Cyborg enfrentándose a los problemas habituales de la adolescencia mientras salvan el mundo.\n\nCanal Cartoon Network",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TOONLS.co (m3u4u)",
       "currentProgram": "Los jóvenes titanes en acción",
-      "currentProgramDesc": "Robin todavía lamenta no haber podido encontrar un huevo de Pascua cuando era un niño, así que los Titanes se dirigen a Gotham para resolver el misterio.",
+      "currentProgramDesc": "Los Titanes se unen a Robin mientras viaja para entregar un regalo de cumpleaños a Batman, pero se desvían varias veces en el camino.",
       "descriptionBase": "Canal Cartoon Network"
     },
     {
@@ -636,16 +636,16 @@
       "name": "Nick Jr",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/nick-jr_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/nick-jr_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/4EvgShbukpyeLBu0BKYNCyQi27y.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ofNbWXNtRrPB1oe7w7ugSCKJyua.jpg",
       "posterShape": "poster",
       "genres": [
         "Infantil"
       ],
-      "description": "05:40 │ EN VIVO AHORA: DORA\nBotas tiene que rescatar a Isa en su Aniversario. Dora lleva un regalo a la fiesta de un Swiper y debe evitar que este robe su propio regalo y arruine la sorpresa.\n\n06:05 │ A CONTINUACIÓN: Pistas de Blue y tú\nEs la noche de la gran inauguración del museo de Blue, y justo cuando Josh desvela la obra maestra de Blue, descubre que desapareció. Deberá jugar a las pistas de Blue para descifrar el misterio y encontrar la pintura de Blue.\n\nCanal Nick Jr",
+      "description": "06:05 │ EN VIVO AHORA: Pistas de Blue y tú\nEs la noche de la gran inauguración del museo de Blue, y justo cuando Josh desvela la obra maestra de Blue, descubre que desapareció. Deberá jugar a las pistas de Blue para descifrar el misterio y encontrar la pintura de Blue.\n\n06:25 │ A CONTINUACIÓN: Barbapapá: ¡Una gran familia!\nBarbapapa y Barbamama regresan al árbol bajo el que nacieron el cual se encuentra en mal estado. Deben rescatarlo rápidamente sin molestar a los animales cercanos.\n\nCanal Nick Jr",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "NICKJMH.ar (m3u4u)",
-      "currentProgram": "DORA",
-      "currentProgramDesc": "Botas tiene que rescatar a Isa en su Aniversario. Dora lleva un regalo a la fiesta de un Swiper y debe evitar que este robe su propio regalo y arruine la sorpresa.",
+      "currentProgram": "Pistas de Blue y tú",
+      "currentProgramDesc": "Es la noche de la gran inauguración del museo de Blue, y justo cuando Josh desvela la obra maestra de Blue, descubre que desapareció. Deberá jugar a las pistas de Blue para descifrar el misterio y encontrar la pintura de Blue.",
       "descriptionBase": "Canal Nick Jr"
     },
     {
@@ -695,11 +695,11 @@
       "genres": [
         "Infantil"
       ],
-      "description": "05:42 │ EN VIVO AHORA: Mini Beat Power Rockers\nUna tormenta frustra el pícnic de los Power Rockers. Dolores trae un antiguo gramófono. Baby Eureka llega a la guardería. Dolores lleva un pez payaso a la guardería. Los Power Rockers no logran ponerse de acuerdo en cómo coordinar sus canciones.\n\n06:08 │ A CONTINUACIÓN: Mini Beat Power Rockers\nWat se queda unas horas extras en la Guardería. Dolores utiliza canciones al revés para controlar a los MBPR. Dolores les enseña a los Power Rockers la importancia de donar. Jay pierde la memoria. Los Power Rockers se encuentran con Baby Country.\n\nCanal Discovery Kids",
+      "description": "06:08 │ EN VIVO AHORA: Mini Beat Power Rockers\nWat se queda unas horas extras en la Guardería. Dolores utiliza canciones al revés para controlar a los MBPR. Dolores les enseña a los Power Rockers la importancia de donar. Jay pierde la memoria. Los Power Rockers se encuentran con Baby Country.\n\n06:34 │ A CONTINUACIÓN: Mini Beat Power Rockers\nWat tiene que mudarse. Una epidemia de piojos invade la guardería. Fuz muestra su cara y descubre un increíble poder.\n\nCanal Discovery Kids",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "DKNL.co (m3u4u)",
       "currentProgram": "Mini Beat Power Rockers",
-      "currentProgramDesc": "Una tormenta frustra el pícnic de los Power Rockers. Dolores trae un antiguo gramófono. Baby Eureka llega a la guardería. Dolores lleva un pez payaso a la guardería. Los Power Rockers no logran ponerse de acuerdo en cómo coordinar sus canciones.",
+      "currentProgramDesc": "Wat se queda unas horas extras en la Guardería. Dolores utiliza canciones al revés para controlar a los MBPR. Dolores les enseña a los Power Rockers la importancia de donar. Jay pierde la memoria. Los Power Rockers se encuentran con Baby Country.",
       "descriptionBase": "Canal Discovery Kids"
     },
     {
@@ -767,7 +767,7 @@
       "genres": [
         "Infantil"
       ],
-      "description": "06:00 │ EN VIVO AHORA: El campamento de Lazlo\nEl Campamento Kidney no sabe qué hacer con su nuevo scout. Lazlo es un mono de espíritu libre que junto a sus amigos, Clam el rinoceronte albino y Raj el elefante, tratarán de molestar a Lumpus, el estricto jefe de la tropa.\n\n06:59 │ A CONTINUACIÓN: Mi compañero de clase es un mono\nAdam Lyon es inscrito por error en una escuela de puros animales, la Secundaria Charles Darwin; el zoológico local y chicos del acuario son sus compañeros de clases: gorilas, jirafas, serpientes, aves, murciélagos y peces.\n\nCanal Tooncast",
+      "description": "06:11 │ EN VIVO AHORA: El campamento de Lazlo\nEl Campamento Kidney no sabe qué hacer con su nuevo scout. Lazlo es un mono de espíritu libre que junto a sus amigos, Clam el rinoceronte albino y Raj el elefante, tratarán de molestar a Lumpus, el estricto jefe de la tropa.\n\n06:59 │ A CONTINUACIÓN: Mi compañero de clase es un mono\nAdam Lyon es inscrito por error en una escuela de puros animales, la Secundaria Charles Darwin; el zoológico local y chicos del acuario son sus compañeros de clases: gorilas, jirafas, serpientes, aves, murciélagos y peces.\n\nCanal Tooncast",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TOONCST.ar (m3u4u)",
       "currentProgram": "El campamento de Lazlo",
@@ -1572,16 +1572,16 @@
       "name": "TeleSur",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/telesur_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/telesur_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/dicdnyYvA8voIodxPaTHlqds7mI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cl5FVcBEgddaC7dUL8HDMH6m2tp.jpg",
       "posterShape": "poster",
       "genres": [
         "Noticias"
       ],
-      "description": "06:00 │ EN VIVO AHORA: Titulares\nInformación minuto a minuto sobre todos los acontecimientos nacionales e internacionales del interés público.\n\n06:05 │ A CONTINUACIÓN: Somos\nUn espacio dedicado a las artes y las culturas, que muestra todos los ámbitos de la creación artística, intelectual y literaria de los pueblos.\n\nCanal TeleSur",
+      "description": "06:05 │ EN VIVO AHORA: Somos\nUn espacio dedicado a las artes y las culturas, que muestra todos los ámbitos de la creación artística, intelectual y literaria de los pueblos.\n\n06:30 │ A CONTINUACIÓN: Telesur Noticias\nLas noticias más importantes de América Latina y el resto del mundo integrados en una sola voz informativa.\n\nCanal TeleSur",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TELESUR.ar (m3u4u)",
-      "currentProgram": "Titulares",
-      "currentProgramDesc": "Información minuto a minuto sobre todos los acontecimientos nacionales e internacionales del interés público.",
+      "currentProgram": "Somos",
+      "currentProgramDesc": "Un espacio dedicado a las artes y las culturas, que muestra todos los ámbitos de la creación artística, intelectual y literaria de los pueblos.",
       "descriptionBase": "Canal TeleSur"
     },
     {
@@ -1626,16 +1626,16 @@
       "name": "Discovery Channel",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/discovery_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/discovery_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/yz7miKQT0HNeLpoK4DpmIUbeufn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uA36ZcZgHWbOaFZ7GfGVgntTkJr.jpg",
       "posterShape": "poster",
       "genres": [
         "Mundo"
       ],
-      "description": "05:24 │ EN VIVO AHORA: Extracted\nTormentas implacables llevan a los supervivientes al límite. Las familias en la sede luchan por recursos críticos en medio de un juego de poder en aumento, y se revela un plan secreto de engaño.\n\n06:14 │ A CONTINUACIÓN: Legado salvaje\nLa paternidad es un viaje lleno de momentos de alegría y peligro, hay mucho en juego: el éxito garantiza el futuro de la vida en el planeta.\n\nCanal Discovery Channel",
+      "description": "06:14 │ EN VIVO AHORA: Legado salvaje\nLa paternidad es un viaje lleno de momentos de alegría y peligro, hay mucho en juego: el éxito garantiza el futuro de la vida en el planeta.\n\n07:00 │ A CONTINUACIÓN: Detrás de los crímenes virales\nAlguien ataca a una mujer embarazada en una autopista. Se produce una persecución salvaje después de que una mujer roba un coche de policía. Dos oficiales fuera de servicio tienen que abandonar su noche de cita para entrar en acción.\n\nCanal Discovery Channel",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TDCL.co (m3u4u)",
-      "currentProgram": "Extracted",
-      "currentProgramDesc": "Tormentas implacables llevan a los supervivientes al límite. Las familias en la sede luchan por recursos críticos en medio de un juego de poder en aumento, y se revela un plan secreto de engaño.",
+      "currentProgram": "Legado salvaje",
+      "currentProgramDesc": "La paternidad es un viaje lleno de momentos de alegría y peligro, hay mucho en juego: el éxito garantiza el futuro de la vida en el planeta.",
       "descriptionBase": "Canal Discovery Channel"
     },
     {
@@ -1644,16 +1644,16 @@
       "name": "Animal Planet",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/animal_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/animal_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/mhvGp9LGViHQviOu86HW0Boo0kI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yW67HL7kOExqzslSGGtgzSctDWB.jpg",
       "posterShape": "poster",
       "genres": [
         "Mundo"
       ],
-      "description": "05:26 │ EN VIVO AHORA: Río sin retorno\nEl capitán de una embarcación, un tipo legendario, acude en auxilio de un practicante de rafting que cayó al agua y corre peligro de muerte. Las fuertes lluvias amenazan con destruir el rancho de Aubrey y ella solicita ayuda para salvar su granero.\n\n06:10 │ A CONTINUACIÓN: Guardianes de Texas\nUna patrulla de rutina se vuelve intensa cuando Kyle Allison y Dustin Delgado descubren que se busca a un pescador por delitos graves y luego corren a la escena de un accidente aéreo.\n\nCanal Animal Planet",
+      "description": "06:10 │ EN VIVO AHORA: Guardianes de Texas\nUna patrulla de rutina se vuelve intensa cuando Kyle Allison y Dustin Delgado descubren que se busca a un pescador por delitos graves y luego corren a la escena de un accidente aéreo.\n\n07:00 │ A CONTINUACIÓN: Río sin retorno\nCon rocas peligrosas a la vista gracias a la marea baja, Buck debe tomar velocidad para mantener su lancha fuera de peligro. Un aterrizaje en una pista estrecha pone a prueba las habilidades de Katie como piloto. Aubrey juega a la casamentera entre su reacia yegua y un burro\n\nCanal Animal Planet",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "ANIPL.co (m3u4u)",
-      "currentProgram": "Río sin retorno",
-      "currentProgramDesc": "El capitán de una embarcación, un tipo legendario, acude en auxilio de un practicante de rafting que cayó al agua y corre peligro de muerte. Las fuertes lluvias amenazan con destruir el rancho de Aubrey y ella solicita ayuda para salvar su granero.",
+      "currentProgram": "Guardianes de Texas",
+      "currentProgramDesc": "Una patrulla de rutina se vuelve intensa cuando Kyle Allison y Dustin Delgado descubren que se busca a un pescador por delitos graves y luego corren a la escena de un accidente aéreo.",
       "descriptionBase": "Canal Animal Planet"
     },
     {
@@ -1685,11 +1685,11 @@
       "genres": [
         "Mundo"
       ],
-      "description": "05:06 │ EN VIVO AHORA: El dúo mecánico\nRichard compra a Aarón una Harley-Davidson WLA '45 de 1942 con el objetivo de restaurar la moto a su estado original en tan solo dos semanas, con el fin de participar en una carrera en la costa de Nueva Jersey.\n\n06:13 │ A CONTINUACIÓN: El dúo mecánico\nRichard decide hacer algo agradable para Aarón y los Monkeys: compra un Camaro '67 montado sobre un chasis K5.\n\nCanal Discovery Turbo",
+      "description": "06:13 │ EN VIVO AHORA: El dúo mecánico\nRichard decide hacer algo agradable para Aarón y los Monkeys: compra un Camaro '67 montado sobre un chasis K5.\n\n07:00 │ A CONTINUACIÓN: Justin y Nick: Supermecánicos\nJust Nichols es conocido por su meticuloso trabajo modificando autos. Mientras trabaja en un C10 de 1960, un cliente le pide que modifique el interior de su auto, un Buick Special de 1938\n\nCanal Discovery Turbo",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "DTURBOL.ar (m3u4u)",
       "currentProgram": "El dúo mecánico",
-      "currentProgramDesc": "Richard compra a Aarón una Harley-Davidson WLA '45 de 1942 con el objetivo de restaurar la moto a su estado original en tan solo dos semanas, con el fin de participar en una carrera en la costa de Nueva Jersey.",
+      "currentProgramDesc": "Richard decide hacer algo agradable para Aarón y los Monkeys: compra un Camaro '67 montado sobre un chasis K5.",
       "descriptionBase": "Canal Discovery Turbo"
     },
     {
@@ -1703,11 +1703,11 @@
       "genres": [
         "Mundo"
       ],
-      "description": "05:45 │ EN VIVO AHORA: Boys Toys\nLa última innovación en el mundo de las motos: la Panigale 1199. El nuevo modelo de Ducati ofrece un rendimiento sin precedentes, un diseño impresionante y una gran innovación tecnológica. También se muestra un vehículo volador.\n\n05:48 │ A CONTINUACIÓN: Boys Toys\nEn Alemania, Boys Toys muestra el innovador Porsche 911, así como un simulador de esquí de última generación, nombrado SkyTech, que reproduce a la perfección la fuerza física de los esquiadores y la sensación de deslizarse sobre la nieve.\n\nCanal H2",
+      "description": "06:10 │ EN VIVO AHORA: Boys Toys\nEn Alemania, Boys Toys muestra el innovador Porsche 911, así como un simulador de esquí de última generación, nombrado SkyTech, que reproduce a la perfección la fuerza física de los esquiadores y la sensación de deslizarse sobre la nieve.\n\n06:12 │ A CONTINUACIÓN: Boys Toys\nÉchale un ojo a la increíble Hellcat X-132. Esta moto, diseñada para dominar la carretera, destaca por sus avances tecnológicos y su innovador diseño. Posteriormente, un recorrido por una de las destilerías de whisky más importantes del mundo.\n\nCanal H2",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "H2LAT.ar (m3u4u)",
       "currentProgram": "Boys Toys",
-      "currentProgramDesc": "La última innovación en el mundo de las motos: la Panigale 1199. El nuevo modelo de Ducati ofrece un rendimiento sin precedentes, un diseño impresionante y una gran innovación tecnológica. También se muestra un vehículo volador.",
+      "currentProgramDesc": "En Alemania, Boys Toys muestra el innovador Porsche 911, así como un simulador de esquí de última generación, nombrado SkyTech, que reproduce a la perfección la fuerza física de los esquiadores y la sensación de deslizarse sobre la nieve.",
       "descriptionBase": "Canal H2"
     },
     {
@@ -1734,16 +1734,16 @@
       "name": "Discovery Science",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/discovery-science_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/discovery-science_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/nPk539xDIiVicnNbY4lcsstqFAT.jpg",
+      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
       "posterShape": "poster",
       "genres": [
         "Mundo"
       ],
-      "description": "05:24 │ EN VIVO AHORA: ¿Quién será el más rudo?\nEl presidente George Washington y el general Douglas MacArthur. La aviadora Amelia Earhart y el boxeador Jack Johnson.\n\n06:12 │ A CONTINUACIÓN: Mitos del Universo\nPhil Plait explora lo que tomaría para que una visita alienígena mortal suceda en la Tierra.\n\nCanal Discovery Science",
+      "description": "06:12 │ EN VIVO AHORA: Mitos del Universo\nPhil Plait explora lo que tomaría para que una visita alienígena mortal suceda en la Tierra.\n\n07:00 │ A CONTINUACIÓN: Ojo crítico\nExperiencias cercanas a la muerte; fantasmas; reencarnación; canalización de espíritu.\n\nCanal Discovery Science",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "DSCIENL.ar (m3u4u)",
-      "currentProgram": "¿Quién será el más rudo?",
-      "currentProgramDesc": "El presidente George Washington y el general Douglas MacArthur. La aviadora Amelia Earhart y el boxeador Jack Johnson.",
+      "currentProgram": "Mitos del Universo",
+      "currentProgramDesc": "Phil Plait explora lo que tomaría para que una visita alienígena mortal suceda en la Tierra.",
       "descriptionBase": "Canal Discovery Science"
     },
     {
@@ -1752,16 +1752,16 @@
       "name": "Discovery World",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/discovery-w_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/discovery-w_logo.png",
-      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
+      "background": "https://image.tmdb.org/t/p/w1280/j5c9sIPVhCylJwZb8nXHxW4ibUU.jpg",
       "posterShape": "poster",
       "genres": [
         "Mundo"
       ],
-      "description": "05:24 │ EN VIVO AHORA: Casas rodantes increíbles\nMarathon Coach construye un RV listo para la familia, repleto con detalles personalizados y mecánicos complejos. A continuación, eche un vistazo a cinco casas rodantes únicas.\n\n06:12 │ A CONTINUACIÓN: Tocinolandia\nTodd conoce a los campeones de tocino de Detroit y comparte su amor por el tocino con los creadores de un sándwich hecho de cerdo; Todd se dirige al bar más antiguo de la ciudad y descubre que la obsesión con el tocino no tiene fronteras.\n\nCanal Discovery World",
+      "description": "06:12 │ EN VIVO AHORA: Tocinolandia\nTodd conoce a los campeones de tocino de Detroit y comparte su amor por el tocino con los creadores de un sándwich hecho de cerdo; Todd se dirige al bar más antiguo de la ciudad y descubre que la obsesión con el tocino no tiene fronteras.\n\n06:36 │ A CONTINUACIÓN: El mejor hotel\nBrooke y Chris viajan a Vancouver, Canadá, de vacaciones, siendo la primera vez que viajan al extranjero.\n\nCanal Discovery World",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "DWRLDHD.ar (m3u4u)",
-      "currentProgram": "Casas rodantes increíbles",
-      "currentProgramDesc": "Marathon Coach construye un RV listo para la familia, repleto con detalles personalizados y mecánicos complejos. A continuación, eche un vistazo a cinco casas rodantes únicas.",
+      "currentProgram": "Tocinolandia",
+      "currentProgramDesc": "Todd conoce a los campeones de tocino de Detroit y comparte su amor por el tocino con los creadores de un sándwich hecho de cerdo; Todd se dirige al bar más antiguo de la ciudad y descubre que la obsesión con el tocino no tiene fronteras.",
       "descriptionBase": "Canal Discovery World"
     },
     {
@@ -1770,16 +1770,16 @@
       "name": "Discovery Theater",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/discovery-the_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/discovery-the_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/5lbZHIGhjsKhR2aLuB1KwjVSf7d.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n5KjnQFZvkR54UIlyaRRfqvZ8DB.jpg",
       "posterShape": "poster",
       "genres": [
         "Mundo"
       ],
-      "description": "05:24 │ EN VIVO AHORA: Pioneros de Polonia\nLos residentes deben prepararse para el deshielo. Las máquinas quedan atrapadas en el lodo, y se paraliza el trabajo en el bosque. Esta situación genera pérdidas financieras. Edward se somete al control de su superior.\n\n06:12 │ A CONTINUACIÓN: Alaska: Peligro en el Aire\nJim busca a un grupo de montañistas desaparecidos; Luke se apresura para llevar a un anciano de la aldea al hospital; un piloto intenta establecer un récord mundial de velocidad al Polo Norte.\n\nCanal Discovery Theater",
+      "description": "06:12 │ EN VIVO AHORA: Alaska: Peligro en el Aire\nJim busca a un grupo de montañistas desaparecidos; Luke se apresura para llevar a un anciano de la aldea al hospital; un piloto intenta establecer un récord mundial de velocidad al Polo Norte.\n\n07:00 │ A CONTINUACIÓN: Clandestinos: El maestro destilador\nLos productores de licor casero compiten usando destilaciones congeladas y ardientes para dirimir quién es el mejor. Lisa Laird Dunn, de la destilería más antigua de los EE. UU., acompaña a Mark, Digger y Tim en el jurado.\n\nCanal Discovery Theater",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "DTHLAHD.ar (m3u4u)",
-      "currentProgram": "Pioneros de Polonia",
-      "currentProgramDesc": "Los residentes deben prepararse para el deshielo. Las máquinas quedan atrapadas en el lodo, y se paraliza el trabajo en el bosque. Esta situación genera pérdidas financieras. Edward se somete al control de su superior.",
+      "currentProgram": "Alaska: Peligro en el Aire",
+      "currentProgramDesc": "Jim busca a un grupo de montañistas desaparecidos; Luke se apresura para llevar a un anciano de la aldea al hospital; un piloto intenta establecer un récord mundial de velocidad al Polo Norte.",
       "descriptionBase": "Canal Discovery Theater"
     }
   ],
