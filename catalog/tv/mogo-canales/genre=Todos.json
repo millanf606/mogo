@@ -384,16 +384,16 @@
       "name": "Tlnovelas",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/tlnovelas_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/tlnovelas_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/t634RGfZNHhqgPJmZl1M3GpOgzM.jpg",
+      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
       "posterShape": "poster",
       "genres": [
         "Entretenimiento"
       ],
-      "description": "17:10 │ EN VIVO AHORA: Enamorándome de Ramón\nUna historia romántica que gira entorno a Fabiola, una joven huérfana que comienza a trabajar en el taller de la familia, y a Ramón, un muchacho con el que compartirá la jornada laboral. Donde nace un amor que tendrá que sortear distintos obstáculos.\n\nCanal Tlnovelas",
+      "description": "EN VIVO AHORA: Sin información de programa\n\nCanal Tlnovelas",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TLNOHI.co (m3u4u)",
-      "currentProgram": "Enamorándome de Ramón",
-      "currentProgramDesc": "Una historia romántica que gira entorno a Fabiola, una joven huérfana que comienza a trabajar en el taller de la familia, y a Ramón, un muchacho con el que compartirá la jornada laboral. Donde nace un amor que tendrá que sortear distintos obstáculos.",
+      "currentProgram": "Sin información de programa",
+      "currentProgramDesc": "",
       "descriptionBase": "Canal Tlnovelas"
     },
     {
@@ -546,16 +546,16 @@
       "name": "MTV",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/mtv_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/mtv_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/iUOr6fduYnrdddnQkG39lHWEd8c.jpg",
+      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
       "posterShape": "poster",
       "genres": [
         "Musica"
       ],
-      "description": "20:30 │ EN VIVO AHORA: Catfish: The TV Show\nA pesar de que Cierra está siempre en línea disponible para Lawrence, ella se niega a conocerlo en persona.\n\n21:15 │ A CONTINUACIÓN: Atrapados en el acto: Doble vida\nCindy acoge a su amigo sin hogar y le ayuda a reconstruir su vida. Esteban se comporta de forma extraña. Monique está convencida de que algo no va bien, por lo que recurre a Tamar.\n\nCanal MTV",
+      "description": "21:15 │ EN VIVO AHORA: Atrapados en el acto: Doble vida\nCindy acoge a su amigo sin hogar y le ayuda a reconstruir su vida. Esteban se comporta de forma extraña. Monique está convencida de que algo no va bien, por lo que recurre a Tamar.\n\n21:55 │ A CONTINUACIÓN: Caught in the Act: Unfaithful\nKate emigró a Estados Unidos desde Rusia, conoció rápidamente a su novio Patrick. Ahora, sus padres le han dado un ultimátum, casarse con Patrick o regresar a Rusia. Pero Patrick parece tener sus propios planes.\n\nCanal MTV",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "MTVL.ar (m3u4u)",
-      "currentProgram": "Catfish: The TV Show",
-      "currentProgramDesc": "A pesar de que Cierra está siempre en línea disponible para Lawrence, ella se niega a conocerlo en persona.",
+      "currentProgram": "Atrapados en el acto: Doble vida",
+      "currentProgramDesc": "Cindy acoge a su amigo sin hogar y le ayuda a reconstruir su vida. Esteban se comporta de forma extraña. Monique está convencida de que algo no va bien, por lo que recurre a Tamar.",
       "descriptionBase": "Canal MTV"
     },
     {
@@ -654,16 +654,16 @@
       "name": "Disney Channel",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/disney-channel_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/disney-channel_logo.png",
-      "background": "https://image.tmdb.org/t/p/w1280/hz6NQHZG9vAdSpwG1qeTCKHupO3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hoLPJjPfYdEWJXG1y7OCgOeipaF.jpg",
       "posterShape": "poster",
       "genres": [
         "Infantil"
       ],
-      "description": "19:01 │ EN VIVO AHORA: Juego de gemelas\nDos gemelas son separadas tras el divorcio de sus padres y crecen en costas opuestas. Terminan conociéndose en un campamento de verano y juntas idean un plan para reunir a sus padres.\n\n21:11 │ A CONTINUACIÓN: Dragon Striker\nKey está ansioso por mostrar por fin su nuevo movimiento estrella en un reñido enfrentamiento contra The Bards.\n\nCanal Disney Channel",
+      "description": "21:11 │ EN VIVO AHORA: Dragon Striker\nKey está ansioso por mostrar por fin su nuevo movimiento estrella en un reñido enfrentamiento contra The Bards.\n\n21:36 │ A CONTINUACIÓN: Los hechiceros más allá de Waverly Place\nLa amiga de Billie del mundo mágico viene de visita.\n\nCanal Disney Channel",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "DISNLS.ar (m3u4u)",
-      "currentProgram": "Juego de gemelas",
-      "currentProgramDesc": "Dos gemelas son separadas tras el divorcio de sus padres y crecen en costas opuestas. Terminan conociéndose en un campamento de verano y juntas idean un plan para reunir a sus padres.",
+      "currentProgram": "Dragon Striker",
+      "currentProgramDesc": "Key está ansioso por mostrar por fin su nuevo movimiento estrella en un reñido enfrentamiento contra The Bards.",
       "descriptionBase": "Canal Disney Channel"
     },
     {
@@ -767,7 +767,7 @@
       "genres": [
         "Infantil"
       ],
-      "description": "21:08 │ EN VIVO AHORA: Sheep en la gran ciudad\nUna oveja a la fuga se esconde en la gran ciudad.\n\n21:36 │ A CONTINUACIÓN: Escuadrón del tiempo\nEl Escuadrón del Tiempo es una organización del futuro encargada de corregir los errores históricos del pasado para evitar que cambien el futuro y afecten al presente de los protagonistas.\n\nCanal Tooncast",
+      "description": "21:10 │ EN VIVO AHORA: Sheep en la gran ciudad\nUna oveja a la fuga se esconde en la gran ciudad.\n\n21:36 │ A CONTINUACIÓN: Escuadrón del tiempo\nEl Escuadrón del Tiempo es una organización del futuro encargada de corregir los errores históricos del pasado para evitar que cambien el futuro y afecten al presente de los protagonistas.\n\nCanal Tooncast",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "TOONCST.ar (m3u4u)",
       "currentProgram": "Sheep en la gran ciudad",
@@ -1590,16 +1590,16 @@
       "name": "DW America",
       "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/dw_poster.png",
       "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/dw_logo.png",
-      "background": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/fondo/fondo-canales.png",
+      "background": "https://image.tmdb.org/t/p/w1280/xfTpd4cFnml40o8ljQMBGnRKcWy.jpg",
       "posterShape": "poster",
       "genres": [
         "Noticias"
       ],
-      "description": "21:00 │ EN VIVO AHORA: DW Noticias\nExplicaciones detalladas, análisis competentes, cobertura de la actualidad mundial: política, negocios, deporte y cultura. Perspectivas fascinantes más allá de los titulares. Atando cabos para espectadores de todo el mundo.\n\n21:15 │ A CONTINUACIÓN: El reportero\nAnálisis de la actualidad.\n\nCanal DW America",
+      "description": "21:15 │ EN VIVO AHORA: El reportero\nAnálisis de la actualidad.\n\n21:30 │ A CONTINUACIÓN: Global es\nUn tercio de la superficie terrestre es terreno de cultivo. Con frecuencia, las prácticas agrícolas destruyen el suelo, sin embargo, hay muchas alternativas que permiten alimentar al mundo sin acabar con el planeta.\n\nCanal DW America",
       "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
       "tvgId": "DWLA.ar (m3u4u)",
-      "currentProgram": "DW Noticias",
-      "currentProgramDesc": "Explicaciones detalladas, análisis competentes, cobertura de la actualidad mundial: política, negocios, deporte y cultura. Perspectivas fascinantes más allá de los titulares. Atando cabos para espectadores de todo el mundo.",
+      "currentProgram": "El reportero",
+      "currentProgramDesc": "Análisis de la actualidad.",
       "descriptionBase": "Canal DW America"
     },
     {
