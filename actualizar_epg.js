@@ -40,7 +40,7 @@ const tmdbCache = {};
 // Función auxiliar para obtener la hora ajustada con la variable UTC en formato 24h (HH:mm)
 function obtenerHoraHHMM(fecha) {
   if (!fecha || !(fecha instanceof Date) || isNaN(fecha)) return '';
-  
+
   const fechaAjustada = new Date(fecha.getTime());
   fechaAjustada.setUTCHours(fechaAjustada.getUTCHours() - UTC);
 
@@ -147,7 +147,7 @@ async function descargarYParsearEPG(epgUrl) {
     const xmlText = buffer.toString('utf8');
     const parser = new xml2js.Parser();
     const result = await parser.parseStringPromise(xmlText);
-    
+
     epgCache[epgUrl] = result;
     return result;
   } catch (error) {
@@ -167,9 +167,9 @@ function parsearFechaXMLTV(str) {
 }
 
 function buscarProgramas(xmlResult, tvgId) {
-  const vacio = { 
-    actual: { titulo: "Sin información de programa", descripcion: "", inicio: null }, 
-    siguiente: null 
+  const vacio = {
+    actual: { titulo: "Sin información de programa", descripcion: "", inicio: null },
+    siguiente: null
   };
 
   if (!xmlResult || !xmlResult.tv || !xmlResult.tv.programme) {
@@ -179,7 +179,7 @@ function buscarProgramas(xmlResult, tvgId) {
   const ahora = new Date();
 
   // 1. Filtrar programas de este canal
-  const programasRaw = xmlResult.tv.programme.filter(p => p.$&& p.$.channel === tvgId);
+  const programasRaw = xmlResult.tv.programme.filter(p => p.$ && p.$.channel === tvgId);
 
   // 2. Mapear y ordenar cronológicamente
   const programas = programasRaw.map(prog => {
@@ -250,6 +250,33 @@ async function procesarTodo() {
     console.log(`Procesando ${listaCanales.length} canales...`);
 
     for (const meta of listaCanales) {
+      if (meta.tvgId === "none") {
+        const nombreCanal = meta.name || meta.id || "";
+        meta.currentProgram = "Sin información de programa";
+        meta.description = `EN VIVO AHORA: Sin información de programa\n\n${nombreCanal}`;
+
+        console.log(`[${meta.name}] -> tvgId="none": solo currentProgram y description actualizados.`);
+
+        const rutaMetaIndividual = path.join(CARPETA_META, `${meta.id}.json`);
+        const contenidoMetaIndividual = {
+          meta: {
+            id: meta.id,
+            type: meta.type || "tv",
+            name: meta.name,
+            poster: meta.poster,
+            logo: meta.logo,
+            background: meta.background || FONDO_POR_DEFECTO,
+            posterShape: meta.posterShape || "poster",
+            genres: meta.genres || [],
+            description: meta.description
+          }
+        };
+
+        fs.writeFileSync(rutaMetaIndividual, JSON.stringify(contenidoMetaIndividual, null, 2), 'utf8');
+        console.log(`    └─ Archivo generado: ${rutaMetaIndividual} (Fondo: ${contenidoMetaIndividual.meta.background})`);
+        continue;
+      }
+
       if (!meta.epgUrl || !meta.tvgId) {
         console.log(`Canal "${meta.name || meta.id}" omitido (falta epgUrl o tvgId).`);
         continue;
@@ -273,7 +300,7 @@ async function procesarTodo() {
       const prefixActual = horaActual ? `${horaActual} │ ` : '';
 
       // Construir la sección de "EN VIVO AHORA"
-      let infoPrograma = actual.descripcion 
+      let infoPrograma = actual.descripcion
         ? `${prefixActual}EN VIVO AHORA: ${actual.titulo}\n${actual.descripcion}`
         : `${prefixActual}EN VIVO AHORA: ${actual.titulo}`;
 
@@ -290,7 +317,7 @@ async function procesarTodo() {
 
       // Limpieza de descripciones previas para evitar acumulación
       if (!meta.descriptionBase) {
-        meta.descriptionBase = meta.description 
+        meta.descriptionBase = meta.description
           ? meta.description
               .replace(/^(?:\d{2}:\d{2}\s*-\s*)?EN VIVO AHORA:[\s\S]*?(?=\n\n[^\n]|\n\n$)/, '')
               .replace(/^(?:\d{2}:\d{2}\s*-\s*)?A CONTINUACIÓN:[\s\S]*?(?=\n\n[^\n]|\n\n$)/, '')
@@ -330,14 +357,14 @@ async function procesarTodo() {
 
     // Guardar catálogo principal
     fs.writeFileSync(RUTA_CATALOGO, JSON.stringify(catalogoFinal, null, 2), 'utf8');
-    
+
     // 5. Generar copias exactas en la subcarpeta requeridas por la opción "extra"
     fs.writeFileSync(RUTA_ACTUALIZAR_JSON, JSON.stringify(catalogoFinal, null, 2), 'utf8');
     fs.writeFileSync(RUTA_TODOS_JSON, JSON.stringify(catalogoFinal, null, 2), 'utf8');
     console.log(`📁 Archivos del catálogo creados con éxito:
-      - ${RUTA_CATALOGO}
-      - ${RUTA_ACTUALIZAR_JSON}
-      - ${RUTA_TODOS_JSON}`);
+- ${RUTA_CATALOGO}
+- ${RUTA_ACTUALIZAR_JSON}
+- ${RUTA_TODOS_JSON}`);
 
     // 6. Incrementar la versión del manifest para forzar refresco en Stremio
     incrementarVersionManifest();
