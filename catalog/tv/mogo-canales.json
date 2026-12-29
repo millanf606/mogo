@@ -989,6 +989,24 @@
       "currentProgram": "On Strike for Christmas",
       "currentProgramDesc": "Mujeres del vecindario se unen cuando sus familias no las aprecian durante las festividades.",
       "descriptionBase": "Canal Sony Movies"
+    },    
+    {
+      "id": "mogo-canal-canal-pluto_adre",
+      "type": "tv",
+      "name": "Pluto Adrenalina",
+      "poster": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/pluto_adre_poster.png",
+      "logo": "https://raw.githubusercontent.com/millanf606/mogo/refs/heads/main/logos/pluto_adre_logo.png",
+      "background": "https://image.tmdb.org/t/p/w1280/jrudoaXcoLyHRPdolyOGemXgPEs.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Cine"
+      ],
+      "description": "",
+      "epgUrl": "http://m3u4u.com/xml/5z3endqqrxap47gjyqpk",
+      "tvgId": "",
+      "currentProgram": "",
+      "currentProgramDesc": "",
+      "descriptionBase": "Canal Pluto Adrenalina"
     },
     {
       "id": "mogo-canal-canal-hbo",
